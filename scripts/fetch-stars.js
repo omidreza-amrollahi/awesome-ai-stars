@@ -49,16 +49,22 @@ async function gql(query, variables) {
 	return json.data;
 }
 
-// Keep the per-repo selection minimal — GitHub's GraphQL query-complexity
-// budget rejects larger combinations of (lists × items × topics/license).
-// The README only needs name, url, stars, language, description.
+// Per-repo selection. GitHub GraphQL has a query-complexity budget that
+// rejects larger combinations of (lists × items × nested fields). With the
+// fields below we drop page sizes (LISTS_PER_PAGE / ITEMS_PER_PAGE) to fit.
 const REPO_FRAGMENT = `
   ... on Repository {
     nameWithOwner
     description
     url
+    homepageUrl
     stargazerCount
+    forkCount
     primaryLanguage { name }
+    licenseInfo { spdxId }
+    pushedAt
+    isArchived
+    repositoryTopics(first: 10) { nodes { topic { name } } }
   }
 `;
 
@@ -102,14 +108,24 @@ function normalize(repo) {
 	return {
 		name: repo.nameWithOwner,
 		url: repo.url,
+		homepage: repo.homepageUrl || null,
 		description: repo.description || '',
 		stars: repo.stargazerCount,
+		forks: repo.forkCount,
 		language: repo.primaryLanguage?.name || null,
+		license: repo.licenseInfo?.spdxId || null,
+		pushedAt: repo.pushedAt || null,
+		archived: !!repo.isArchived,
+		topics: (repo.repositoryTopics?.nodes || [])
+			.map((n) => n?.topic?.name)
+			.filter(Boolean),
 	};
 }
 
-const LISTS_PER_PAGE = 25;
-const ITEMS_PER_PAGE = 25;
+// Smaller pages — the richer REPO_FRAGMENT pushes us over the complexity
+// budget at 25×25.
+const LISTS_PER_PAGE = 15;
+const ITEMS_PER_PAGE = 15;
 
 async function fetchAllListItems(listName, listCursorWhenFound, firstPage) {
 	const items = firstPage.nodes.map(normalize).filter(Boolean);
@@ -138,12 +154,16 @@ async function main() {
 	console.log('Fetching starred lists from GitHub…');
 	const lists = [];
 	let listCursor = null;
-	let prevListCursor = null;
 
 	while (true) {
+		// `cursorForThisPage` is the `after` we used to fetch this page of
+		// lists. To paginate items WITHIN any of those lists, we re-query
+		// the same lists page by passing the same cursor, then look up the
+		// list by name and read its next items page.
+		const cursorForThisPage = listCursor;
 		const data = await gql(LISTS_QUERY, {
 			first: LISTS_PER_PAGE,
-			after: listCursor,
+			after: cursorForThisPage,
 			itemsFirst: ITEMS_PER_PAGE,
 		});
 		const page = data.viewer.lists;
@@ -151,7 +171,7 @@ async function main() {
 			process.stdout.write(`  - ${l.name}: `);
 			const items = await fetchAllListItems(
 				l.name,
-				prevListCursor,
+				cursorForThisPage,
 				l.items,
 			);
 			console.log(`${items.length} repos`);
@@ -163,7 +183,6 @@ async function main() {
 			});
 		}
 		if (!page.pageInfo.hasNextPage) break;
-		prevListCursor = listCursor;
 		listCursor = page.pageInfo.endCursor;
 	}
 

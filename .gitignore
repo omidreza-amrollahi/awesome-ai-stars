@@ -3,3 +3,8 @@ node_modules/
 *.log
 .env
 .env.local
+
+# README cache: 10MB of fetched READMEs, regenerable via npm run fetch:readmes
+data/readmes/
+data/batches/
+data/categorized/

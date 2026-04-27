@@ -1,13 +1,16 @@
 {
-	"name": "awesome-ai-stars",
+	"name": "the-ai-builder",
 	"version": "1.0.0",
-	"description": "A curated, auto-refreshable list of my GitHub stars in the AI/LLM ecosystem.",
+	"description": "Hand-curated, opinionated reference of GitHub repos for engineers building LLM apps. Organized by where each tool sits in the LLM stack.",
 	"private": true,
 	"type": "module",
 	"scripts": {
 		"fetch": "node scripts/fetch-stars.js",
+		"fetch:readmes": "node scripts/fetch-readmes.js",
+		"prepare": "node scripts/prepare-batches.js",
+		"merge": "node scripts/merge-categorized.js",
 		"generate": "node scripts/generate-readme.js",
-		"refresh": "npm run fetch && npm run generate"
+		"refresh": "npm run fetch && npm run fetch:readmes && npm run generate"
 	},
 	"engines": {
 		"node": ">=20"
