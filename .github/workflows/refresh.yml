@@ -1,0 +1,35 @@
+# Weekly refresh of stars + README. Disabled by default — uncomment the
+# `schedule` trigger and confirm the GITHUB_TOKEN has the right scopes
+# (no extra scopes needed for public repos via viewer.lists, but a fine-grained
+# PAT must include "Followers" + "Starring" read for private lists to surface).
+
+name: Refresh stars
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: '17 6 * * 1' # Mondays 06:17 UTC
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch + regenerate
+        env:
+          GITHUB_TOKEN: ${{ secrets.STARS_TOKEN }}
+        run: npm run refresh
+      - name: Commit if changed
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "stars-bot"
+            git config user.email "stars-bot@users.noreply.github.com"
+            git add data/stars.json README.md
+            git commit -m "chore: refresh stars ($(date -u +%Y-%m-%d))"
+            git push
+          fi

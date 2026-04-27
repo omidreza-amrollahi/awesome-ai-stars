@@ -1,0 +1,15 @@
+{
+	"name": "awesome-ai-stars",
+	"version": "1.0.0",
+	"description": "A curated, auto-refreshable list of my GitHub stars in the AI/LLM ecosystem.",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"fetch": "node scripts/fetch-stars.js",
+		"generate": "node scripts/generate-readme.js",
+		"refresh": "npm run fetch && npm run generate"
+	},
+	"engines": {
+		"node": ">=20"
+	}
+}

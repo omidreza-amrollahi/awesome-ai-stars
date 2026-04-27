@@ -1,0 +1,3605 @@
+{
+  "fetchedAt": "2026-04-27T11:13:54.137Z",
+  "listCount": 32,
+  "repoCount": 482,
+  "lists": [
+    {
+      "name": "Document Extraction",
+      "description": "",
+      "count": 16,
+      "repositories": [
+        {
+          "name": "CatchTheTornado/text-extract-api",
+          "url": "https://github.com/CatchTheTornado/text-extract-api",
+          "description": "Document (PDF, Word, PPTX ...) extraction and parse API using state of the art modern OCRs + Ollama supported models. Anonymize documents. Remove PII. Convert any document or picture to structured JSON or Markdown",
+          "stars": 3096,
+          "language": "Python"
+        },
+        {
+          "name": "getomni-ai/zerox",
+          "url": "https://github.com/getomni-ai/zerox",
+          "description": "OCR & Document Extraction using vision models",
+          "stars": 12220,
+          "language": "TypeScript"
+        },
+        {
+          "name": "ocrmypdf/OCRmyPDF",
+          "url": "https://github.com/ocrmypdf/OCRmyPDF",
+          "description": "OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched",
+          "stars": 33459,
+          "language": "Python"
+        },
+        {
+          "name": "QuivrHQ/MegaParse",
+          "url": "https://github.com/QuivrHQ/MegaParse",
+          "description": "File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx in a format that is ideal for LLMs. ",
+          "stars": 7353,
+          "language": "Python"
+        },
+        {
+          "name": "VectifyAI/PageIndex",
+          "url": "https://github.com/VectifyAI/PageIndex",
+          "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+          "stars": 25843,
+          "language": "Python"
+        },
+        {
+          "name": "bytedance/Dolphin",
+          "url": "https://github.com/bytedance/Dolphin",
+          "description": "The official repo for “Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting”, ACL, 2025.",
+          "stars": 8917,
+          "language": "Python"
+        },
+        {
+          "name": "microsoft/markitdown",
+          "url": "https://github.com/microsoft/markitdown",
+          "description": "Python tool for converting files and office documents to Markdown.",
+          "stars": 117703,
+          "language": "Python"
+        },
+        {
+          "name": "docling-project/docling",
+          "url": "https://github.com/docling-project/docling",
+          "description": "Get your documents ready for gen AI",
+          "stars": 58644,
+          "language": "Python"
+        },
+        {
+          "name": "chonkie-inc/chonkie",
+          "url": "https://github.com/chonkie-inc/chonkie",
+          "description": "🦛 CHONK docs with Chonkie ✨ — The lightweight ingestion library for fast, efficient and robust RAG pipelines",
+          "stars": 3958,
+          "language": "Python"
+        },
+        {
+          "name": "pikepdf/pikepdf",
+          "url": "https://github.com/pikepdf/pikepdf",
+          "description": "A Python library for reading and writing PDF, powered by QPDF",
+          "stars": 2703,
+          "language": "Python"
+        },
+        {
+          "name": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "stars": 61322,
+          "language": "Python"
+        },
+        {
+          "name": "deepseek-ai/DeepSeek-OCR",
+          "url": "https://github.com/deepseek-ai/DeepSeek-OCR",
+          "description": "Contexts Optical Compression",
+          "stars": 22902,
+          "language": "Python"
+        },
+        {
+          "name": "ucbepic/docetl",
+          "url": "https://github.com/ucbepic/docetl",
+          "description": "A system for agentic LLM-powered data processing and ETL",
+          "stars": 3728,
+          "language": "Python"
+        },
+        {
+          "name": "lotus-data/lotus",
+          "url": "https://github.com/lotus-data/lotus",
+          "description": "AI-Powered Data Processing: Use LOTUS to process all of your datasets with LLMs and embeddings. Enjoy up to 1000x speedups with fast, accurate query processing, that's as simple as writing Pandas code",
+          "stars": 1582,
+          "language": "Python"
+        },
+        {
+          "name": "imanoop7/Ollama-OCR",
+          "url": "https://github.com/imanoop7/Ollama-OCR",
+          "description": "",
+          "stars": 2282,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "opendataloader-project/opendataloader-pdf",
+          "url": "https://github.com/opendataloader-project/opendataloader-pdf",
+          "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+          "stars": 19473,
+          "language": "Java"
+        }
+      ]
+    },
+    {
+      "name": "Crawlers and scrapers",
+      "description": "",
+      "count": 9,
+      "repositories": [
+        {
+          "name": "BuilderIO/gpt-crawler",
+          "url": "https://github.com/BuilderIO/gpt-crawler",
+          "description": "Crawl a site to generate knowledge files to create your own custom GPT from a URL",
+          "stars": 22241,
+          "language": "TypeScript"
+        },
+        {
+          "name": "unclecode/crawl4ai",
+          "url": "https://github.com/unclecode/crawl4ai",
+          "description": "🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper. Don't be shy, join here: https://discord.gg/jP8KfhDhyN",
+          "stars": 64650,
+          "language": "Python"
+        },
+        {
+          "name": "getmaxun/maxun",
+          "url": "https://github.com/getmaxun/maxun",
+          "description": "🔥 The open-source no-code platform for web scraping, crawling, search and AI data extraction • Turn websites into structured APIs in minutes 🔥 ",
+          "stars": 15531,
+          "language": "TypeScript"
+        },
+        {
+          "name": "joeyism/linkedin_scraper",
+          "url": "https://github.com/joeyism/linkedin_scraper",
+          "description": "A library that scrapes Linkedin for user data",
+          "stars": 4003,
+          "language": "Python"
+        },
+        {
+          "name": "manjuq/LinkedIn-Job-Applicant-Scraper",
+          "url": "https://github.com/manjuq/LinkedIn-Job-Applicant-Scraper",
+          "description": "LinkedIn Job Applicant Scraper: A Python-based web scraper using Selenium to extract applicant information from LinkedIn profiles, facilitating automated data gathering for recruitment processes",
+          "stars": 13,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "TufayelLUS/LinkedIn-Scraper",
+          "url": "https://github.com/TufayelLUS/LinkedIn-Scraper",
+          "description": "A LinkedIn Scraper to scrape up to 1k LinkedIn profiles(due to LinkedIn limit) from company profile links and save their e-mail addresses if available! (actively maintained, if anything doesn't work, open an issue in the repo)",
+          "stars": 270,
+          "language": "Python"
+        },
+        {
+          "name": "scrapy/scrapy",
+          "url": "https://github.com/scrapy/scrapy",
+          "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
+          "stars": 61469,
+          "language": "Python"
+        },
+        {
+          "name": "mishushakov/llm-scraper",
+          "url": "https://github.com/mishushakov/llm-scraper",
+          "description": "Turn any webpage into structured data using LLMs",
+          "stars": 6351,
+          "language": "TypeScript"
+        },
+        {
+          "name": "D4Vinci/Scrapling",
+          "url": "https://github.com/D4Vinci/Scrapling",
+          "description": "🕷️ An adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl!",
+          "stars": 39040,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Tutorials",
+      "description": "",
+      "count": 30,
+      "repositories": [
+        {
+          "name": "aladdinpersson/Machine-Learning-Collection",
+          "url": "https://github.com/aladdinpersson/Machine-Learning-Collection",
+          "description": "A resource for learning about Machine learning & Deep Learning",
+          "stars": 8427,
+          "language": "Python"
+        },
+        {
+          "name": "udacity/deep-learning-v2-pytorch",
+          "url": "https://github.com/udacity/deep-learning-v2-pytorch",
+          "description": "Projects and exercises for the latest Deep Learning ND program https://www.udacity.com/course/deep-learning-nanodegree--nd101",
+          "stars": 5503,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "DataTalksClub/mlops-zoomcamp",
+          "url": "https://github.com/DataTalksClub/mlops-zoomcamp",
+          "description": "Free MLOps course from DataTalks.Club",
+          "stars": 14508,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "AnshuJalan/wad-workshop-resources",
+          "url": "https://github.com/AnshuJalan/wad-workshop-resources",
+          "description": "",
+          "stars": 3,
+          "language": null
+        },
+        {
+          "name": "GokuMohandas/Made-With-ML",
+          "url": "https://github.com/GokuMohandas/Made-With-ML",
+          "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
+          "stars": 47416,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "krahets/hello-algo",
+          "url": "https://github.com/krahets/hello-algo",
+          "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
+          "stars": 125704,
+          "language": "Java"
+        },
+        {
+          "name": "microsoft/Web-Dev-For-Beginners",
+          "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
+          "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
+          "stars": 95687,
+          "language": "JavaScript"
+        },
+        {
+          "name": "DataExpert-io/data-engineer-handbook",
+          "url": "https://github.com/DataExpert-io/data-engineer-handbook",
+          "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
+          "stars": 41102,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "stas00/ml-engineering",
+          "url": "https://github.com/stas00/ml-engineering",
+          "description": "Machine Learning Engineering Open Book",
+          "stars": 17804,
+          "language": "Python"
+        },
+        {
+          "name": "udlbook/udlbook",
+          "url": "https://github.com/udlbook/udlbook",
+          "description": "Understanding Deep Learning - Simon J.D. Prince",
+          "stars": 9394,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "microsoft/Mastering-GitHub-Copilot-for-Paired-Programming",
+          "url": "https://github.com/microsoft/Mastering-GitHub-Copilot-for-Paired-Programming",
+          "description": "A multi-module course teaching everything you need to know about using GitHub Copilot as an AI Peer Programming resource.",
+          "stars": 7815,
+          "language": "Python"
+        },
+        {
+          "name": "nilbuild/developer-roadmap",
+          "url": "https://github.com/nilbuild/developer-roadmap",
+          "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+          "stars": 353739,
+          "language": "TypeScript"
+        },
+        {
+          "name": "decodingai-magazine/second-brain-ai-assistant-course",
+          "url": "https://github.com/decodingai-magazine/second-brain-ai-assistant-course",
+          "description": "Learn to build your Second Brain AI assistant with LLMs, agents, RAG, fine-tuning, LLMOps and AI systems techniques.",
+          "stars": 2665,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "geohot/fromthetransistor",
+          "url": "https://github.com/geohot/fromthetransistor",
+          "description": "From the Transistor to the Web Browser, a rough outline for a 12 week course",
+          "stars": 6503,
+          "language": null
+        },
+        {
+          "name": "NirDiamant/RAG_Techniques",
+          "url": "https://github.com/NirDiamant/RAG_Techniques",
+          "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
+          "stars": 26996,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "NirDiamant/agents-towards-production",
+          "url": "https://github.com/NirDiamant/agents-towards-production",
+          "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
+          "stars": 18931,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "omidreza-amrollahi/DeepLearning.AI---Retrieval-Augmented-Generation--RAG-",
+          "url": "https://github.com/omidreza-amrollahi/DeepLearning.AI---Retrieval-Augmented-Generation--RAG-",
+          "description": "",
+          "stars": 1,
+          "language": null
+        },
+        {
+          "name": "ripienaar/free-for-dev",
+          "url": "https://github.com/ripienaar/free-for-dev",
+          "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+          "stars": 120931,
+          "language": "HTML"
+        },
+        {
+          "name": "Shubhamsaboo/awesome-llm-apps",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+          "description": "100+ AI Agent & RAG apps you can actually run — clone, customize, ship.",
+          "stars": 107725,
+          "language": "Python"
+        },
+        {
+          "name": "donnemartin/system-design-primer",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+          "stars": 344786,
+          "language": "Python"
+        },
+        {
+          "name": "patchy631/ai-engineering-hub",
+          "url": "https://github.com/patchy631/ai-engineering-hub",
+          "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+          "stars": 34147,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "mtdvio/every-programmer-should-know",
+          "url": "https://github.com/mtdvio/every-programmer-should-know",
+          "description": "A collection of (mostly) technical things every software developer should know about",
+          "stars": 98823,
+          "language": null
+        },
+        {
+          "name": "charlax/professional-programming",
+          "url": "https://github.com/charlax/professional-programming",
+          "description": "A collection of learning resources for curious software engineers",
+          "stars": 50766,
+          "language": "Python"
+        },
+        {
+          "name": "GorvGoyl/Clone-Wars",
+          "url": "https://github.com/GorvGoyl/Clone-Wars",
+          "description": "100+ open-source clones of popular sites like Airbnb, Amazon, Instagram, Netflix, Tiktok, Spotify, Whatsapp, Youtube etc. See source code, demo links, tech stack, github stars.",
+          "stars": 34141,
+          "language": null
+        },
+        {
+          "name": "yangshun/tech-interview-handbook",
+          "url": "https://github.com/yangshun/tech-interview-handbook",
+          "description": "Curated coding interview preparation materials for busy software engineers",
+          "stars": 139041,
+          "language": "TypeScript"
+        },
+        {
+          "name": "systemdesign42/system-design-academy",
+          "url": "https://github.com/systemdesign42/system-design-academy",
+          "description": "If you want to become good at system design, join this newsletter now 👇",
+          "stars": 24212,
+          "language": null
+        },
+        {
+          "name": "codecrafters-io/build-your-own-x",
+          "url": "https://github.com/codecrafters-io/build-your-own-x",
+          "description": "Master programming by recreating your favorite technologies from scratch.",
+          "stars": 497233,
+          "language": "Markdown"
+        },
+        {
+          "name": "neural-maze/philoagents-course",
+          "url": "https://github.com/neural-maze/philoagents-course",
+          "description": "When Philosophy meets AI",
+          "stars": 1482,
+          "language": "Python"
+        },
+        {
+          "name": "decodingai-magazine/enterprise-mcp-course",
+          "url": "https://github.com/decodingai-magazine/enterprise-mcp-course",
+          "description": "Learn to build from scratch an AI PR reviewer integrated with GitHub, Slack and Asana that scales within your organization.",
+          "stars": 265,
+          "language": "Python"
+        },
+        {
+          "name": "iusztinpaul/designing-real-world-ai-agents-workshop",
+          "url": "https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop",
+          "description": "Hands-on workshop: Build a multi-agent AI system from scratch — Deep Research Agent + Writing Workflow served as MCP servers. Includes code, slides, and video",
+          "stars": 196,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "AI Agents",
+      "description": "The NLP list still contains repos that are about AI Agents and need to move them here over time",
+      "count": 34,
+      "repositories": [
+        {
+          "name": "emcie-co/parlant",
+          "url": "https://github.com/emcie-co/parlant",
+          "description": "The interaction control harness for customer-facing AI agents - optimized for building controlled, consistent, and predictable customer interactions with LLMs.",
+          "stars": 18027,
+          "language": "Python"
+        },
+        {
+          "name": "SamuelSchmidgall/AgentLaboratory",
+          "url": "https://github.com/SamuelSchmidgall/AgentLaboratory",
+          "description": "Agent Laboratory is an end-to-end autonomous research workflow meant to assist you as the human researcher toward implementing your research ideas",
+          "stars": 5534,
+          "language": "Python"
+        },
+        {
+          "name": "askui/python-sdk",
+          "url": "https://github.com/askui/python-sdk",
+          "description": "Enable AI to control your desktop, mobile and HMI devices",
+          "stars": 529,
+          "language": "Python"
+        },
+        {
+          "name": "aws-samples/aws-agentic-document-assistant",
+          "url": "https://github.com/aws-samples/aws-agentic-document-assistant",
+          "description": "An agent based LLM assistant that extends RAG with batch entity extraction and SQL querying to improve performance on multi-step and analytical questions.",
+          "stars": 98,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "FoundationAgents/MetaGPT",
+          "url": "https://github.com/FoundationAgents/MetaGPT",
+          "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+          "stars": 67460,
+          "language": "Python"
+        },
+        {
+          "name": "NirDiamant/GenAI_Agents",
+          "url": "https://github.com/NirDiamant/GenAI_Agents",
+          "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
+          "stars": 21604,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "microsoft/OmniParser",
+          "url": "https://github.com/microsoft/OmniParser",
+          "description": "A simple screen parsing tool towards pure vision based GUI agent",
+          "stars": 24691,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "getzep/graphiti",
+          "url": "https://github.com/getzep/graphiti",
+          "description": "Build Real-Time Knowledge Graphs for AI Agents",
+          "stars": 25431,
+          "language": "Python"
+        },
+        {
+          "name": "agno-agi/agno",
+          "url": "https://github.com/agno-agi/agno",
+          "description": "Build, run, manage agentic software at scale.",
+          "stars": 39709,
+          "language": "Python"
+        },
+        {
+          "name": "browser-use/web-ui",
+          "url": "https://github.com/browser-use/web-ui",
+          "description": "🖥️ Run AI Agent in your browser.",
+          "stars": 15910,
+          "language": "Python"
+        },
+        {
+          "name": "pydantic/pydantic-ai",
+          "url": "https://github.com/pydantic/pydantic-ai",
+          "description": "AI Agent Framework, the Pydantic way",
+          "stars": 16671,
+          "language": "Python"
+        },
+        {
+          "name": "gensx-inc/gensx",
+          "url": "https://github.com/gensx-inc/gensx",
+          "description": "The TypeScript framework for agents & workflows with react-like components. Lightning fast dev loop. Easy to learn. Easy to extend.",
+          "stars": 527,
+          "language": "TypeScript"
+        },
+        {
+          "name": "QwenLM/Qwen-Agent",
+          "url": "https://github.com/QwenLM/Qwen-Agent",
+          "description": "Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc.",
+          "stars": 16197,
+          "language": "Python"
+        },
+        {
+          "name": "sisig-ai/doctor",
+          "url": "https://github.com/sisig-ai/doctor",
+          "description": "Doctor is a tool for discovering, crawl, and indexing web sites to be exposed as an MCP server for LLM agents.",
+          "stars": 466,
+          "language": "Python"
+        },
+        {
+          "name": "langflow-ai/langflow",
+          "url": "https://github.com/langflow-ai/langflow",
+          "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+          "stars": 147413,
+          "language": "Python"
+        },
+        {
+          "name": "Fosowl/agenticSeek",
+          "url": "https://github.com/Fosowl/agenticSeek",
+          "description": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. 🔔 Official updates only via twitter @Martin993886460 (Beware of fake account)",
+          "stars": 26119,
+          "language": "Python"
+        },
+        {
+          "name": "HKUDS/AutoAgent",
+          "url": "https://github.com/HKUDS/AutoAgent",
+          "description": "\"AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework\"",
+          "stars": 9227,
+          "language": "Python"
+        },
+        {
+          "name": "raminmohammadi/ai-agent-smart-assist",
+          "url": "https://github.com/raminmohammadi/ai-agent-smart-assist",
+          "description": "",
+          "stars": 214,
+          "language": "Python"
+        },
+        {
+          "name": "e2b-dev/awesome-ai-agents",
+          "url": "https://github.com/e2b-dev/awesome-ai-agents",
+          "description": "A list of AI autonomous agents",
+          "stars": 27505,
+          "language": null
+        },
+        {
+          "name": "SafeRL-Lab/agentic-web",
+          "url": "https://github.com/SafeRL-Lab/agentic-web",
+          "description": "Agentic Web: Weaving the Next Web with AI Agents.",
+          "stars": 465,
+          "language": null
+        },
+        {
+          "name": "simstudioai/sim",
+          "url": "https://github.com/simstudioai/sim",
+          "description": "Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer for your AI workforce.",
+          "stars": 27882,
+          "language": "TypeScript"
+        },
+        {
+          "name": "gotohuman/gotohuman-langgraph-lead-example",
+          "url": "https://github.com/gotohuman/gotohuman-langgraph-lead-example",
+          "description": "",
+          "stars": 101,
+          "language": "TypeScript"
+        },
+        {
+          "name": "bytedance/UI-TARS-desktop",
+          "url": "https://github.com/bytedance/UI-TARS-desktop",
+          "description": "The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra",
+          "stars": 29540,
+          "language": "TypeScript"
+        },
+        {
+          "name": "bytebot-ai/bytebot",
+          "url": "https://github.com/bytebot-ai/bytebot",
+          "description": "Bytebot is a self-hosted AI desktop agent that automates computer tasks through natural language commands, operating within a containerized Linux desktop environment.",
+          "stars": 10908,
+          "language": "TypeScript"
+        },
+        {
+          "name": "sentient-agi/ROMA",
+          "url": "https://github.com/sentient-agi/ROMA",
+          "description": "Recursive-Open-Meta-Agent v0.1 (Beta). A meta-agent framework to build high-performance multi-agent systems.",
+          "stars": 5027,
+          "language": "Python"
+        },
+        {
+          "name": "agentscope-ai/agentscope",
+          "url": "https://github.com/agentscope-ai/agentscope",
+          "description": "Build and run agents you can see, understand and trust.",
+          "stars": 24394,
+          "language": "Python"
+        },
+        {
+          "name": "humanlayer/12-factor-agents",
+          "url": "https://github.com/humanlayer/12-factor-agents",
+          "description": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
+          "stars": 19526,
+          "language": "TypeScript"
+        },
+        {
+          "name": "carneiroDotDev/agentic-ai-ws",
+          "url": "https://github.com/carneiroDotDev/agentic-ai-ws",
+          "description": "Agentic AI workshop: from the agent loop to multi-agents",
+          "stars": 14,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "GoogleCloudPlatform/agent-starter-pack",
+          "url": "https://github.com/GoogleCloudPlatform/agent-starter-pack",
+          "description": "Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD, evaluation, and observability.",
+          "stars": 6342,
+          "language": "Python"
+        },
+        {
+          "name": "666ghj/BettaFish",
+          "url": "https://github.com/666ghj/BettaFish",
+          "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
+          "stars": 40640,
+          "language": "Python"
+        },
+        {
+          "name": "gastownhall/beads",
+          "url": "https://github.com/gastownhall/beads",
+          "description": "Beads - A memory upgrade for your coding agent",
+          "stars": 21916,
+          "language": "Go"
+        },
+        {
+          "name": "BloopAI/vibe-kanban",
+          "url": "https://github.com/BloopAI/vibe-kanban",
+          "description": "Get 10X more out of Claude Code, Codex or any coding agent",
+          "stars": 25584,
+          "language": "Rust"
+        },
+        {
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "stars": 119592,
+          "language": "Python"
+        },
+        {
+          "name": "langgenius/dify",
+          "url": "https://github.com/langgenius/dify",
+          "description": "Production-ready platform for agentic workflow development.",
+          "stars": 139318,
+          "language": "TypeScript"
+        }
+      ]
+    },
+    {
+      "name": "Time Series",
+      "description": "",
+      "count": 6,
+      "repositories": [
+        {
+          "name": "thuml/Time-Series-Library",
+          "url": "https://github.com/thuml/Time-Series-Library",
+          "description": "A Library for Advanced Deep Time Series Models for General Time Series Analysis.",
+          "stars": 12140,
+          "language": "Python"
+        },
+        {
+          "name": "stumpy-dev/stumpy",
+          "url": "https://github.com/stumpy-dev/stumpy",
+          "description": "STUMPY is a powerful and scalable Python library for modern time series analysis",
+          "stars": 4083,
+          "language": "Python"
+        },
+        {
+          "name": "facebook/prophet",
+          "url": "https://github.com/facebook/prophet",
+          "description": "Tool for producing high quality forecasts for time series data that has multiple seasonality with linear or non-linear growth.",
+          "stars": 20150,
+          "language": "Python"
+        },
+        {
+          "name": "ourownstory/neural_prophet",
+          "url": "https://github.com/ourownstory/neural_prophet",
+          "description": "NeuralProphet: A simple forecasting package",
+          "stars": 4267,
+          "language": "Python"
+        },
+        {
+          "name": "Nixtla/nixtla",
+          "url": "https://github.com/Nixtla/nixtla",
+          "description": "TimeGPT-1: production ready pre-trained Time Series Foundation Model  for forecasting and anomaly detection. Generative pretrained transformer for time series trained on over 100B data points. It's capable of accurately predicting various domains such as retail, electricity, finance, and IoT with just a few lines of code 🚀.",
+          "stars": 3864,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "google-research/timesfm",
+          "url": "https://github.com/google-research/timesfm",
+          "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+          "stars": 18702,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Azure",
+      "description": "All the repos that are related to Microsoft Azure",
+      "count": 23,
+      "repositories": [
+        {
+          "name": "MicrosoftLearning/mslearn-azure-ml",
+          "url": "https://github.com/MicrosoftLearning/mslearn-azure-ml",
+          "description": "",
+          "stars": 303,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "Azure-Samples/contoso-chat",
+          "url": "https://github.com/Azure-Samples/contoso-chat",
+          "description": "This sample has the full End2End process of creating RAG application with Prompty and Azure AI Foundry. It includes GPT-4 LLM application code, evaluations, deployment automation with AZD CLI, GitHub actions for evaluation and deployment and intent mapping for multiple LLM task mapping.",
+          "stars": 759,
+          "language": "Bicep"
+        },
+        {
+          "name": "Azure-Samples/contoso-creative-writer",
+          "url": "https://github.com/Azure-Samples/contoso-creative-writer",
+          "description": "A creative writing multi-agent solution to help users write articles.",
+          "stars": 420,
+          "language": "Bicep"
+        },
+        {
+          "name": "Azure-Samples/summarization-openai-python-promptflow",
+          "url": "https://github.com/Azure-Samples/summarization-openai-python-promptflow",
+          "description": "This solution converts speech to text and then processes and summarizes the text based on the prompt scenario.",
+          "stars": 39,
+          "language": "Bicep"
+        },
+        {
+          "name": "microsoft/ai-agents-for-beginners",
+          "url": "https://github.com/microsoft/ai-agents-for-beginners",
+          "description": "12 Lessons to Get Started Building AI Agents",
+          "stars": 59772,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "Azure/MachineLearningNotebooks",
+          "url": "https://github.com/Azure/MachineLearningNotebooks",
+          "description": "Python notebooks with ML and deep learning examples with Azure Machine Learning Python SDK | Microsoft",
+          "stars": 4390,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "Azure-Samples/graphrag-accelerator",
+          "url": "https://github.com/Azure-Samples/graphrag-accelerator",
+          "description": "One-click deploy of a Knowledge Graph powered RAG (GraphRAG) in Azure",
+          "stars": 2410,
+          "language": "Python"
+        },
+        {
+          "name": "MicrosoftLearning/mslearn-knowledge-mining",
+          "url": "https://github.com/MicrosoftLearning/mslearn-knowledge-mining",
+          "description": "Lab files for Azure AI Knowledge Mining modules",
+          "stars": 157,
+          "language": "C#"
+        },
+        {
+          "name": "Azure-Samples/container-apps-openai",
+          "url": "https://github.com/Azure-Samples/container-apps-openai",
+          "description": "This sample shows how to create two Azure Container Apps that use OpenAI, LangChain, ChromaDB, and Chainlit using Terraform.",
+          "stars": 153,
+          "language": "HCL"
+        },
+        {
+          "name": "microsoft/AzureDataRetrievalAugmentedGenerationSamples",
+          "url": "https://github.com/microsoft/AzureDataRetrievalAugmentedGenerationSamples",
+          "description": "Samples to demonstrate pathways for Retrieval Augmented Generation (RAG) for Azure Data ",
+          "stars": 176,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "Azure-Samples/azure-search-power-skills",
+          "url": "https://github.com/Azure-Samples/azure-search-power-skills",
+          "description": "A collection of useful functions to be deployed as custom skills for Azure Cognitive Search",
+          "stars": 320,
+          "language": "C#"
+        },
+        {
+          "name": "microsoft/PubSec-Info-Assistant",
+          "url": "https://github.com/microsoft/PubSec-Info-Assistant",
+          "description": "Information Assistant, built with Azure OpenAI Service, Industry Accelerator",
+          "stars": 399,
+          "language": "Python"
+        },
+        {
+          "name": "Azure/GPT-RAG",
+          "url": "https://github.com/Azure/GPT-RAG",
+          "description": "Sharing the learning along the way we been gathering to enable Azure OpenAI at enterprise scale in a secure manner. GPT-RAG core is a Retrieval-Augmented Generation pattern running in Azure, using Azure Cognitive Search for retrieval and Azure OpenAI large language models to power ChatGPT-style and Q&A experiences.",
+          "stars": 1149,
+          "language": "Python"
+        },
+        {
+          "name": "Azure-Samples/chat-with-your-data-solution-accelerator",
+          "url": "https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator",
+          "description": "A Solution Accelerator for the RAG pattern running in Azure, using Azure AI Search for retrieval and Azure OpenAI large language models to power ChatGPT-style and Q&A experiences. This includes most common requirements and best practices.",
+          "stars": 1164,
+          "language": "Python"
+        },
+        {
+          "name": "Azure-Samples/openai",
+          "url": "https://github.com/Azure-Samples/openai",
+          "description": "The repository for all Azure OpenAI Samples complementing the OpenAI cookbook. ",
+          "stars": 1321,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "microsoft/sample-app-aoai-chatGPT",
+          "url": "https://github.com/microsoft/sample-app-aoai-chatGPT",
+          "description": "Sample code for a simple web chat experience through Azure OpenAI, including Azure OpenAI On Your Data.",
+          "stars": 1921,
+          "language": "Python"
+        },
+        {
+          "name": "Azure/azureml-examples",
+          "url": "https://github.com/Azure/azureml-examples",
+          "description": "Official community-driven Azure Machine Learning examples, tested with GitHub Actions.",
+          "stars": 1995,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "Azure-Samples/azure-search-openai-demo",
+          "url": "https://github.com/Azure-Samples/azure-search-openai-demo",
+          "description": "A sample app for the Retrieval-Augmented Generation pattern running in Azure, using Azure AI Search for retrieval and Azure OpenAI large language models  to power ChatGPT-style and Q&A experiences.",
+          "stars": 7639,
+          "language": "Python"
+        },
+        {
+          "name": "microsoft/generative-ai-for-beginners",
+          "url": "https://github.com/microsoft/generative-ai-for-beginners",
+          "description": "21 Lessons, Get Started Building with Generative AI ",
+          "stars": 109911,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "microsoft/rag-time",
+          "url": "https://github.com/microsoft/rag-time",
+          "description": "RAG Time: A 5-week Learning Journey to Mastering RAG",
+          "stars": 862,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "nlweb-ai/NLWeb",
+          "url": "https://github.com/nlweb-ai/NLWeb",
+          "description": "Main reference implementation for NLWeb, implemented in Python.",
+          "stars": 6195,
+          "language": "Python"
+        },
+        {
+          "name": "Azure-Samples/Azure-Language-OpenAI-Conversational-Agent-Accelerator",
+          "url": "https://github.com/Azure-Samples/Azure-Language-OpenAI-Conversational-Agent-Accelerator",
+          "description": "A solution accelerator project harnessing the capabilities of Azure AI Language to augment an existing Azure OpenAI RAG chat app. Utilize Conversational Language Understanding (CLU) and Custom Question Answering (CQA) to dynamically improve a RAG chat experience.",
+          "stars": 122,
+          "language": "Python"
+        },
+        {
+          "name": "microsoft/CAIRA",
+          "url": "https://github.com/microsoft/CAIRA",
+          "description": "Composable AI Reference Architectures (CAIRA)",
+          "stars": 200,
+          "language": "HCL"
+        }
+      ]
+    },
+    {
+      "name": "Finance",
+      "description": "",
+      "count": 26,
+      "repositories": [
+        {
+          "name": "AI4Finance-Foundation/FinGPT",
+          "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+          "description": "FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace.",
+          "stars": 19837,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "MarcelU101/reDeFi",
+          "url": "https://github.com/MarcelU101/reDeFi",
+          "description": "",
+          "stars": 1,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "PyPortfolio/PyPortfolioOpt",
+          "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
+          "description": "Financial portfolio optimisation in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity",
+          "stars": 5674,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "thk3421-models/cardiel",
+          "url": "https://github.com/thk3421-models/cardiel",
+          "description": "A tool for portfolio managers: use the Black-Litterman model to view optimal portfolio allocations using several of the most popular optimization methods.",
+          "stars": 84,
+          "language": "Python"
+        },
+        {
+          "name": "cobiwave/simplefolio",
+          "url": "https://github.com/cobiwave/simplefolio",
+          "description": "⚡️ A minimal portfolio template for Developers",
+          "stars": 14131,
+          "language": "SCSS"
+        },
+        {
+          "name": "OpenBB-finance/OpenBB",
+          "url": "https://github.com/OpenBB-finance/OpenBB",
+          "description": "Financial data platform for analysts, quants and AI agents.",
+          "stars": 66578,
+          "language": "Python"
+        },
+        {
+          "name": "wilsonfreitas/awesome-quant",
+          "url": "https://github.com/wilsonfreitas/awesome-quant",
+          "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+          "stars": 25840,
+          "language": "HTML"
+        },
+        {
+          "name": "avantgardefinance/enzyme-bot",
+          "url": "https://github.com/avantgardefinance/enzyme-bot",
+          "description": "A naive bot for Enzyme Finance",
+          "stars": 18,
+          "language": "TypeScript"
+        },
+        {
+          "name": "dcajasn/Riskfolio-Lib",
+          "url": "https://github.com/dcajasn/Riskfolio-Lib",
+          "description": "Portfolio Optimization and Quantitative Strategic Asset Allocation in Python",
+          "stars": 4098,
+          "language": "C++"
+        },
+        {
+          "name": "polakowo/vectorbt",
+          "url": "https://github.com/polakowo/vectorbt",
+          "description": "The backtesting engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one.",
+          "stars": 7298,
+          "language": "Python"
+        },
+        {
+          "name": "hummingbot/hummingbot",
+          "url": "https://github.com/hummingbot/hummingbot",
+          "description": "Open source software that helps you create and deploy high-frequency crypto trading bots",
+          "stars": 18367,
+          "language": "Python"
+        },
+        {
+          "name": "QuantConnect/Lean",
+          "url": "https://github.com/QuantConnect/Lean",
+          "description": "Lean Algorithmic Trading Engine by QuantConnect (Python, C#)",
+          "stars": 18652,
+          "language": "C#"
+        },
+        {
+          "name": "ranaroussi/qtpylib",
+          "url": "https://github.com/ranaroussi/qtpylib",
+          "description": "QTPyLib, Pythonic Algorithmic Trading ",
+          "stars": 2257,
+          "language": "Python"
+        },
+        {
+          "name": "stefan-jansen/machine-learning-for-trading",
+          "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+          "description": "Code for Machine Learning for Algorithmic Trading, 2nd edition.",
+          "stars": 17158,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "jesse-ai/jesse",
+          "url": "https://github.com/jesse-ai/jesse",
+          "description": "An advanced crypto trading bot written in Python",
+          "stars": 7801,
+          "language": "JavaScript"
+        },
+        {
+          "name": "CryptoSignal/Crypto-Signal",
+          "url": "https://github.com/CryptoSignal/Crypto-Signal",
+          "description": "Github.com/CryptoSignal - Trading & Technical Analysis Bot - 4,100+ stars, 1,100+ forks",
+          "stars": 5536,
+          "language": "Python"
+        },
+        {
+          "name": "kernc/backtesting.py",
+          "url": "https://github.com/kernc/backtesting.py",
+          "description": "🔎 📈 🐍 💰  Backtest trading strategies in Python.",
+          "stars": 8242,
+          "language": "Python"
+        },
+        {
+          "name": "ccxt/ccxt",
+          "url": "https://github.com/ccxt/ccxt",
+          "description": "A cryptocurrency trading API with more than 100 exchanges in JavaScript / TypeScript / Python / C# / PHP / Go ",
+          "stars": 42082,
+          "language": "Python"
+        },
+        {
+          "name": "Zaczero/CBBI",
+          "url": "https://github.com/Zaczero/CBBI",
+          "description": "📊 The official Python implementation of the ColinTalksCrypto Bitcoin Bull Run Index (CBBI)",
+          "stars": 205,
+          "language": "Python"
+        },
+        {
+          "name": "BitcoinRaven/Bitcoin-Risk-Metric-V2",
+          "url": "https://github.com/BitcoinRaven/Bitcoin-Risk-Metric-V2",
+          "description": "This code is for bitcoin risk metric, the whole purpose of it is to help you DCA your investment according to bitcoin risk. Check youtube channel videos to understand more.",
+          "stars": 51,
+          "language": "Python"
+        },
+        {
+          "name": "enzoampil/fastquant",
+          "url": "https://github.com/enzoampil/fastquant",
+          "description": "fastquant — Backtest and optimize your ML trading strategies with only 3 lines of code!",
+          "stars": 1752,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "mhallsmoore/qstrader",
+          "url": "https://github.com/mhallsmoore/qstrader",
+          "description": "QuantStart.com - QSTrader backtesting simulation engine.",
+          "stars": 3351,
+          "language": "Python"
+        },
+        {
+          "name": "santiment/sanpy",
+          "url": "https://github.com/santiment/sanpy",
+          "description": "Santiment API Python Client",
+          "stars": 111,
+          "language": "Python"
+        },
+        {
+          "name": "colabre2020/LSTM-BERT-stock-predictor",
+          "url": "https://github.com/colabre2020/LSTM-BERT-stock-predictor",
+          "description": "",
+          "stars": 87,
+          "language": "Python"
+        },
+        {
+          "name": "LuckyOne7777/LLM-Trading-Lab",
+          "url": "https://github.com/LuckyOne7777/LLM-Trading-Lab",
+          "description": "This repo powers my experiment where ChatGPT manages a real-money micro-cap stock portfolio.",
+          "stars": 7443,
+          "language": "Python"
+        },
+        {
+          "name": "The-Swarm-Corporation/AutoHedge",
+          "url": "https://github.com/The-Swarm-Corporation/AutoHedge",
+          "description": "Build your autonomous hedge fund in minutes. AutoHedge harnesses the power of swarm intelligence and AI agents to automate market analysis, risk management, and trade execution.",
+          "stars": 1781,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Code Assistants",
+      "description": "This list contains repos that assist in coding with AI e.g. building a RAG over a code base or coding agents",
+      "count": 26,
+      "repositories": [
+        {
+          "name": "coderamp-labs/gitingest",
+          "url": "https://github.com/coderamp-labs/gitingest",
+          "description": "Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase ",
+          "stars": 14425,
+          "language": "Python"
+        },
+        {
+          "name": "mufeedvh/code2prompt",
+          "url": "https://github.com/mufeedvh/code2prompt",
+          "description": "A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting.",
+          "stars": 7306,
+          "language": "Rust"
+        },
+        {
+          "name": "TabbyML/tabby",
+          "url": "https://github.com/TabbyML/tabby",
+          "description": "Self-hosted AI coding assistant",
+          "stars": 33472,
+          "language": "Rust"
+        },
+        {
+          "name": "FoundationAgents/OpenManus",
+          "url": "https://github.com/FoundationAgents/OpenManus",
+          "description": "No fortress, purely open ground.  OpenManus is Coming.",
+          "stars": 55928,
+          "language": "Python"
+        },
+        {
+          "name": "ymichael/open-codex",
+          "url": "https://github.com/ymichael/open-codex",
+          "description": "Lightweight coding agent that runs in your terminal",
+          "stars": 2189,
+          "language": "TypeScript"
+        },
+        {
+          "name": "potpie-ai/potpie",
+          "url": "https://github.com/potpie-ai/potpie",
+          "description": "Spec-driven development for large codebases",
+          "stars": 5355,
+          "language": "Python"
+        },
+        {
+          "name": "kleneway/pastemax",
+          "url": "https://github.com/kleneway/pastemax",
+          "description": "A simple tool to select files from a repository to copy/paste into an LLM",
+          "stars": 1171,
+          "language": "TypeScript"
+        },
+        {
+          "name": "voideditor/void",
+          "url": "https://github.com/voideditor/void",
+          "description": "",
+          "stars": 28660,
+          "language": "TypeScript"
+        },
+        {
+          "name": "openai/codex",
+          "url": "https://github.com/openai/codex",
+          "description": "Lightweight coding agent that runs in your terminal",
+          "stars": 78215,
+          "language": "Rust"
+        },
+        {
+          "name": "anthropics/claude-code",
+          "url": "https://github.com/anthropics/claude-code",
+          "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+          "stars": 118349,
+          "language": "Shell"
+        },
+        {
+          "name": "Doriandarko/deepseek-engineer",
+          "url": "https://github.com/Doriandarko/deepseek-engineer",
+          "description": "A powerful coding assistant application that integrates with the DeepSeek API to process user conversations and generate structured JSON responses. Through an intuitive command-line interface, it can read local file contents, create new files, and apply diff edits to existing files in real time.",
+          "stars": 2239,
+          "language": "Python"
+        },
+        {
+          "name": "AsyncFuncAI/deepwiki-open",
+          "url": "https://github.com/AsyncFuncAI/deepwiki-open",
+          "description": "Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the discord: https://discord.gg/gMwThUMeme",
+          "stars": 15945,
+          "language": "Python"
+        },
+        {
+          "name": "kuafuai/DevOpsGPT",
+          "url": "https://github.com/kuafuai/DevOpsGPT",
+          "description": "Multi agent system for AI-driven software development. Combine LLM with DevOps tools to convert natural language requirements into working software. Supports any development language and extends the existing code.",
+          "stars": 5958,
+          "language": "HTML"
+        },
+        {
+          "name": "langtalks/swe-agent",
+          "url": "https://github.com/langtalks/swe-agent",
+          "description": "🤖 AI-powered software engineering multi-agent system with researcher and developer agents that automate code implementation through intelligent planning and execution. Built with LangGraph multi-agent workflows",
+          "stars": 628,
+          "language": "Python"
+        },
+        {
+          "name": "eyaltoledano/claude-task-master",
+          "url": "https://github.com/eyaltoledano/claude-task-master",
+          "description": "An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.",
+          "stars": 26876,
+          "language": "JavaScript"
+        },
+        {
+          "name": "github/codeql",
+          "url": "https://github.com/github/codeql",
+          "description": "CodeQL: the libraries and queries that power security researchers around the world, as well as code scanning in GitHub Advanced Security",
+          "stars": 9528,
+          "language": "CodeQL"
+        },
+        {
+          "name": "abi/screenshot-to-code",
+          "url": "https://github.com/abi/screenshot-to-code",
+          "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
+          "stars": 72384,
+          "language": "TypeScript"
+        },
+        {
+          "name": "sourcebot-dev/sourcebot",
+          "url": "https://github.com/sourcebot-dev/sourcebot",
+          "description": "Sourcebot is a self-hosted tool that helps humans and agents understand your codebase.",
+          "stars": 3294,
+          "language": "TypeScript"
+        },
+        {
+          "name": "dyad-sh/dyad",
+          "url": "https://github.com/dyad-sh/dyad",
+          "description": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!",
+          "stars": 20184,
+          "language": "TypeScript"
+        },
+        {
+          "name": "langchain-ai/open-swe",
+          "url": "https://github.com/langchain-ai/open-swe",
+          "description": "An Open-Source Asynchronous Coding Agent",
+          "stars": 9669,
+          "language": "Python"
+        },
+        {
+          "name": "warpdotdev/Warp",
+          "url": "https://github.com/warpdotdev/Warp",
+          "description": "Warp is an agentic development environment, born out of the terminal.",
+          "stars": 26511,
+          "language": null
+        },
+        {
+          "name": "humanlayer/humanlayer",
+          "url": "https://github.com/humanlayer/humanlayer",
+          "description": "The best way to get AI coding agents to solve hard problems in complex codebases.",
+          "stars": 10613,
+          "language": "TypeScript"
+        },
+        {
+          "name": "github/spec-kit",
+          "url": "https://github.com/github/spec-kit",
+          "description": "💫 Toolkit to help you get started with Spec-Driven Development",
+          "stars": 91135,
+          "language": "Python"
+        },
+        {
+          "name": "python/mypy",
+          "url": "https://github.com/python/mypy",
+          "description": "Optional static typing for Python",
+          "stars": 20389,
+          "language": "Python"
+        },
+        {
+          "name": "anomalyco/opencode",
+          "url": "https://github.com/anomalyco/opencode",
+          "description": "The open source coding agent.",
+          "stars": 150339,
+          "language": "TypeScript"
+        },
+        {
+          "name": "shotgun-sh/shotgun",
+          "url": "https://github.com/shotgun-sh/shotgun",
+          "description": "Spec Driven Development 🤠 Write codebase-aware specs for AI coding agents so they don't derail.",
+          "stars": 655,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "UI Components",
+      "description": "",
+      "count": 4,
+      "repositories": [
+        {
+          "name": "onesine/react-tailwindcss-datepicker",
+          "url": "https://github.com/onesine/react-tailwindcss-datepicker",
+          "description": "Modern date range picker component for React using Tailwind 3 and dayjs. Alternative to Litepie Datepicker.",
+          "stars": 609,
+          "language": "TypeScript"
+        },
+        {
+          "name": "CopilotKit/CopilotKit",
+          "url": "https://github.com/CopilotKit/CopilotKit",
+          "description": "The Frontend Stack for Agents & Generative UI. React + Angular.  Makers of the AG-UI Protocol",
+          "stars": 30460,
+          "language": "TypeScript"
+        },
+        {
+          "name": "ag-ui-protocol/ag-ui",
+          "url": "https://github.com/ag-ui-protocol/ag-ui",
+          "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+          "stars": 13206,
+          "language": "Python"
+        },
+        {
+          "name": "google/A2UI",
+          "url": "https://github.com/google/A2UI",
+          "description": "",
+          "stars": 14368,
+          "language": "TypeScript"
+        }
+      ]
+    },
+    {
+      "name": "Databases",
+      "description": "",
+      "count": 10,
+      "repositories": [
+        {
+          "name": "drawdb-io/drawdb",
+          "url": "https://github.com/drawdb-io/drawdb",
+          "description": "Free, simple, and intuitive online database diagram editor and SQL generator.",
+          "stars": 37119,
+          "language": "JavaScript"
+        },
+        {
+          "name": "influxdata/influxdb",
+          "url": "https://github.com/influxdata/influxdb",
+          "description": "Scalable datastore for metrics, events, and real-time analytics",
+          "stars": 31465,
+          "language": "Rust"
+        },
+        {
+          "name": "timescale/timescaledb",
+          "url": "https://github.com/timescale/timescaledb",
+          "description": "A time-series database for high-performance real-time analytics packaged as a Postgres extension",
+          "stars": 22492,
+          "language": "C"
+        },
+        {
+          "name": "pocketbase/pocketbase",
+          "url": "https://github.com/pocketbase/pocketbase",
+          "description": "Open Source realtime backend in 1 file",
+          "stars": 58002,
+          "language": "Go"
+        },
+        {
+          "name": "mindsdb/mindsdb",
+          "url": "https://github.com/mindsdb/mindsdb",
+          "description": "AI Data Vault - A query engine for AI Agents to securely query data from any datasource",
+          "stars": 39061,
+          "language": "Python"
+        },
+        {
+          "name": "milvus-io/milvus",
+          "url": "https://github.com/milvus-io/milvus",
+          "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+          "stars": 44006,
+          "language": "Go"
+        },
+        {
+          "name": "sqlalchemy/alembic",
+          "url": "https://github.com/sqlalchemy/alembic",
+          "description": "A database migrations tool for SQLAlchemy.",
+          "stars": 4096,
+          "language": "Python"
+        },
+        {
+          "name": "vanna-ai/vanna",
+          "url": "https://github.com/vanna-ai/vanna",
+          "description": "🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄.",
+          "stars": 23339,
+          "language": "Python"
+        },
+        {
+          "name": "DataPupOrg/DataPup",
+          "url": "https://github.com/DataPupOrg/DataPup",
+          "description": "A modern, AI-assisted, cross-platform database client - free",
+          "stars": 307,
+          "language": "TypeScript"
+        },
+        {
+          "name": "yichuan-w/LEANN",
+          "url": "https://github.com/yichuan-w/LEANN",
+          "description": "[MLsys2026]: RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
+          "stars": 10916,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "MCP",
+      "description": "",
+      "count": 7,
+      "repositories": [
+        {
+          "name": "punkpeye/awesome-mcp-servers",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers",
+          "description": "A collection of MCP servers.",
+          "stars": 85745,
+          "language": null
+        },
+        {
+          "name": "lastmile-ai/mcp-agent",
+          "url": "https://github.com/lastmile-ai/mcp-agent",
+          "description": "Build effective agents using Model Context Protocol and simple workflow patterns",
+          "stars": 8295,
+          "language": "Python"
+        },
+        {
+          "name": "github/github-mcp-server",
+          "url": "https://github.com/github/github-mcp-server",
+          "description": "GitHub's official MCP Server",
+          "stars": 29284,
+          "language": "Go"
+        },
+        {
+          "name": "PrefectHQ/fastmcp",
+          "url": "https://github.com/PrefectHQ/fastmcp",
+          "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+          "stars": 24880,
+          "language": "Python"
+        },
+        {
+          "name": "aipotheosis-labs/aci",
+          "url": "https://github.com/aipotheosis-labs/aci",
+          "description": "ACI.dev is the open source tool-calling platform that hooks up 600+ tools into any agentic IDE or custom AI agent through direct function calling or a unified MCP server. The birthplace of VibeOps.",
+          "stars": 4757,
+          "language": "Python"
+        },
+        {
+          "name": "googleapis/mcp-toolbox",
+          "url": "https://github.com/googleapis/mcp-toolbox",
+          "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+          "stars": 14825,
+          "language": "Go"
+        },
+        {
+          "name": "google/mcp",
+          "url": "https://github.com/google/mcp",
+          "description": "Google 💚 MCP",
+          "stars": 3980,
+          "language": null
+        }
+      ]
+    },
+    {
+      "name": "Talk to AI",
+      "description": "",
+      "count": 8,
+      "repositories": [
+        {
+          "name": "gpaiva00/talk-to-chatGPT",
+          "url": "https://github.com/gpaiva00/talk-to-chatGPT",
+          "description": "Talk to ChatGPT with your voice.",
+          "stars": 5,
+          "language": "TypeScript"
+        },
+        {
+          "name": "AllAboutAI-YT/talk-to-chatgpt",
+          "url": "https://github.com/AllAboutAI-YT/talk-to-chatgpt",
+          "description": "Talk To ChatGPT",
+          "stars": 118,
+          "language": "Python"
+        },
+        {
+          "name": "mingkuan/voice-assistant-chatgpt",
+          "url": "https://github.com/mingkuan/voice-assistant-chatgpt",
+          "description": "Voice Assistant based on Whisper ASR and ChatGPT API",
+          "stars": 62,
+          "language": "Python"
+        },
+        {
+          "name": "angeligareta/hey-nova-gpt-voice-assistant",
+          "url": "https://github.com/angeligareta/hey-nova-gpt-voice-assistant",
+          "description": "Talk to your personal GPT Voice Assistant like Google Assistant or Alexa 🇪🇸🇬🇧, locally on your MacOS/Linux machine 🎤",
+          "stars": 20,
+          "language": "Python"
+        },
+        {
+          "name": "cogentapps/chat-with-gpt",
+          "url": "https://github.com/cogentapps/chat-with-gpt",
+          "description": "An open-source ChatGPT app with a voice",
+          "stars": 2363,
+          "language": "TypeScript"
+        },
+        {
+          "name": "Vaibhavs10/insanely-fast-whisper",
+          "url": "https://github.com/Vaibhavs10/insanely-fast-whisper",
+          "description": "",
+          "stars": 12684,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "cjpais/Handy",
+          "url": "https://github.com/cjpais/Handy",
+          "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+          "stars": 20622,
+          "language": "Rust"
+        },
+        {
+          "name": "microsoft/VibeVoice",
+          "url": "https://github.com/microsoft/VibeVoice",
+          "description": "Open-Source Frontier Voice AI",
+          "stars": 42228,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Frameworks",
+      "description": "",
+      "count": 18,
+      "repositories": [
+        {
+          "name": "unifyai/ivy",
+          "url": "https://github.com/unifyai/ivy",
+          "description": "Convert Machine Learning Code Between Frameworks",
+          "stars": 14204,
+          "language": "Python"
+        },
+        {
+          "name": "fastai/fastai",
+          "url": "https://github.com/fastai/fastai",
+          "description": "The fastai deep learning library",
+          "stars": 27988,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "public-apis/public-apis",
+          "url": "https://github.com/public-apis/public-apis",
+          "description": "A collective list of free APIs",
+          "stars": 426870,
+          "language": "Python"
+        },
+        {
+          "name": "reflex-dev/reflex",
+          "url": "https://github.com/reflex-dev/reflex",
+          "description": "🕸️ Web apps in pure Python 🐍",
+          "stars": 28311,
+          "language": "Python"
+        },
+        {
+          "name": "mongodb-labs/full-stack-fastapi-mongodb",
+          "url": "https://github.com/mongodb-labs/full-stack-fastapi-mongodb",
+          "description": "Full stack, modern web application generator. Using FastAPI, MongoDB as database, Docker, automatic HTTPS and more.",
+          "stars": 813,
+          "language": "TypeScript"
+        },
+        {
+          "name": "mesop-dev/mesop",
+          "url": "https://github.com/mesop-dev/mesop",
+          "description": "Rapidly build AI apps in Python",
+          "stars": 6525,
+          "language": "Python"
+        },
+        {
+          "name": "LonamiWebs/Telethon",
+          "url": "https://github.com/LonamiWebs/Telethon",
+          "description": "Pure Python 3 MTProto API Telegram client library, for bots too!",
+          "stars": 11959,
+          "language": "Python"
+        },
+        {
+          "name": "Avaiga/taipy",
+          "url": "https://github.com/Avaiga/taipy",
+          "description": "Turns Data and AI algorithms into production-ready web applications in no time.",
+          "stars": 19178,
+          "language": "Python"
+        },
+        {
+          "name": "Delgan/loguru",
+          "url": "https://github.com/Delgan/loguru",
+          "description": "Python logging made (stupidly) simple",
+          "stars": 23833,
+          "language": "Python"
+        },
+        {
+          "name": "n8n-io/n8n",
+          "url": "https://github.com/n8n-io/n8n",
+          "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+          "stars": 185773,
+          "language": "TypeScript"
+        },
+        {
+          "name": "3b1b/manim",
+          "url": "https://github.com/3b1b/manim",
+          "description": "Animation engine for explanatory math videos",
+          "stars": 86337,
+          "language": "Python"
+        },
+        {
+          "name": "pathwaycom/pathway",
+          "url": "https://github.com/pathwaycom/pathway",
+          "description": "Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.",
+          "stars": 63399,
+          "language": "Python"
+        },
+        {
+          "name": "browserbase/stagehand",
+          "url": "https://github.com/browserbase/stagehand",
+          "description": "The SDK For Browser Agents",
+          "stars": 22359,
+          "language": "TypeScript"
+        },
+        {
+          "name": "microsoft/autogen",
+          "url": "https://github.com/microsoft/autogen",
+          "description": "A programming framework for agentic AI",
+          "stars": 57485,
+          "language": "Python"
+        },
+        {
+          "name": "kleneway/next-ai-starter",
+          "url": "https://github.com/kleneway/next-ai-starter",
+          "description": "Opinionated batteries-included starter kit optimized for building applications using AI coding tools",
+          "stars": 512,
+          "language": "TypeScript"
+        },
+        {
+          "name": "tensorzero/tensorzero",
+          "url": "https://github.com/tensorzero/tensorzero",
+          "description": "TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation.",
+          "stars": 11281,
+          "language": "Rust"
+        },
+        {
+          "name": "deepset-ai/haystack",
+          "url": "https://github.com/deepset-ai/haystack",
+          "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
+          "stars": 24996,
+          "language": "MDX"
+        },
+        {
+          "name": "VERT-sh/VERT",
+          "url": "https://github.com/VERT-sh/VERT",
+          "description": "The next-generation file converter. Open source, fully local* and free forever.",
+          "stars": 14690,
+          "language": "Svelte"
+        }
+      ]
+    },
+    {
+      "name": "Fullstack AI apps",
+      "description": "",
+      "count": 8,
+      "repositories": [
+        {
+          "name": "google-gemini/gemini-fullstack-langgraph-quickstart",
+          "url": "https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart",
+          "description": "Get started with building Fullstack Agents using Gemini 2.5 and LangGraph",
+          "stars": 18124,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "danny-avila/LibreChat",
+          "url": "https://github.com/danny-avila/LibreChat",
+          "description": "Enhanced ChatGPT Clone: Features Agents, MCP, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active.",
+          "stars": 36125,
+          "language": "TypeScript"
+        },
+        {
+          "name": "ChatGPTNextWeb/NextChat",
+          "url": "https://github.com/ChatGPTNextWeb/NextChat",
+          "description": "✨ Light and Fast AI Assistant. Support: Web | iOS | MacOS | Android |  Linux | Windows",
+          "stars": 87820,
+          "language": "TypeScript"
+        },
+        {
+          "name": "codexu/note-gen",
+          "url": "https://github.com/codexu/note-gen",
+          "description": "A cross-platform Markdown AI note-taking software.",
+          "stars": 11323,
+          "language": "TypeScript"
+        },
+        {
+          "name": "weaviate/elysia",
+          "url": "https://github.com/weaviate/elysia",
+          "description": "Python package and backend for the Elysia platform app.",
+          "stars": 1895,
+          "language": "Python"
+        },
+        {
+          "name": "run-llama/semtools",
+          "url": "https://github.com/run-llama/semtools",
+          "description": "Semantic search and document parsing tools for the command line",
+          "stars": 1777,
+          "language": "Rust"
+        },
+        {
+          "name": "weaviate/Verba",
+          "url": "https://github.com/weaviate/Verba",
+          "description": "Retrieval Augmented Generation (RAG) chatbot powered by Weaviate",
+          "stars": 7664,
+          "language": "Python"
+        },
+        {
+          "name": "lfnovo/open-notebook",
+          "url": "https://github.com/lfnovo/open-notebook",
+          "description": "An Open Source implementation of Notebook LM with more flexibility and features",
+          "stars": 22760,
+          "language": "TypeScript"
+        }
+      ]
+    },
+    {
+      "name": "Deep Search",
+      "description": "",
+      "count": 16,
+      "repositories": [
+        {
+          "name": "jina-ai/node-DeepResearch",
+          "url": "https://github.com/jina-ai/node-DeepResearch",
+          "description": "Keep searching, reading webpages, reasoning until it finds the answer (or exceeding the token budget)",
+          "stars": 5159,
+          "language": "TypeScript"
+        },
+        {
+          "name": "assafelovic/gpt-researcher",
+          "url": "https://github.com/assafelovic/gpt-researcher",
+          "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
+          "stars": 26736,
+          "language": "Python"
+        },
+        {
+          "name": "langchain-ai/open_deep_research",
+          "url": "https://github.com/langchain-ai/open_deep_research",
+          "description": "",
+          "stars": 11251,
+          "language": "Python"
+        },
+        {
+          "name": "langchain-ai/local-deep-researcher",
+          "url": "https://github.com/langchain-ai/local-deep-researcher",
+          "description": "Fully local web research and report writing assistant",
+          "stars": 9074,
+          "language": "Python"
+        },
+        {
+          "name": "togethercomputer/open_deep_research",
+          "url": "https://github.com/togethercomputer/open_deep_research",
+          "description": "Together Open Deep Research",
+          "stars": 367,
+          "language": "Python"
+        },
+        {
+          "name": "guy-hartstein/company-research-agent",
+          "url": "https://github.com/guy-hartstein/company-research-agent",
+          "description": "An agentic company research tool powered by LangGraph and Tavily that conducts deep diligence on companies using a multi-agent framework. It leverages Google's Gemini 2.5 Flash and OpenAI's GPT-5.1 on the backend for inference.",
+          "stars": 1703,
+          "language": "Python"
+        },
+        {
+          "name": "MODSetter/SurfSense",
+          "url": "https://github.com/MODSetter/SurfSense",
+          "description": "An open source, privacy focused alternative to NotebookLM for teams with no data limits. Join our Discord: https://discord.gg/ejRNvftDp9",
+          "stars": 14005,
+          "language": "Python"
+        },
+        {
+          "name": "bytedance/deer-flow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+          "stars": 63978,
+          "language": "Python"
+        },
+        {
+          "name": "google-gemini/gemini-fullstack-langgraph-quickstart",
+          "url": "https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart",
+          "description": "Get started with building Fullstack Agents using Gemini 2.5 and LangGraph",
+          "stars": 18124,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "langchain-ai/rag-research-agent-template",
+          "url": "https://github.com/langchain-ai/rag-research-agent-template",
+          "description": "",
+          "stars": 304,
+          "language": "Python"
+        },
+        {
+          "name": "zilliztech/deep-searcher",
+          "url": "https://github.com/zilliztech/deep-searcher",
+          "description": "Open Source Deep Research Alternative to Reason and Search on Private Data. Written in Python.",
+          "stars": 7791,
+          "language": "Python"
+        },
+        {
+          "name": "stanford-oval/storm",
+          "url": "https://github.com/stanford-oval/storm",
+          "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
+          "stars": 28130,
+          "language": "Python"
+        },
+        {
+          "name": "Alibaba-NLP/DeepResearch",
+          "url": "https://github.com/Alibaba-NLP/DeepResearch",
+          "description": "Tongyi Deep Research, the Leading Open-source Deep Research Agent",
+          "stars": 18757,
+          "language": "Python"
+        },
+        {
+          "name": "langchain-ai/deepagents",
+          "url": "https://github.com/langchain-ai/deepagents",
+          "description": "Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the ability to spawn subagents - well-equipped to handle complex agentic tasks.",
+          "stars": 21852,
+          "language": "Python"
+        },
+        {
+          "name": "dzhng/deep-research",
+          "url": "https://github.com/dzhng/deep-research",
+          "description": "An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction overtime and deep dive into a topic.",
+          "stars": 18823,
+          "language": "TypeScript"
+        },
+        {
+          "name": "SalesforceAIResearch/enterprise-deep-research",
+          "url": "https://github.com/SalesforceAIResearch/enterprise-deep-research",
+          "description": "Salesforce Enterprise Deep Research",
+          "stars": 1158,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "LLM Evaluation",
+      "description": "",
+      "count": 18,
+      "repositories": [
+        {
+          "name": "Giskard-AI/giskard-oss",
+          "url": "https://github.com/Giskard-AI/giskard-oss",
+          "description": "🐢 Open-Source Evaluation & Testing library for LLM Agents",
+          "stars": 5304,
+          "language": "Python"
+        },
+        {
+          "name": "vibrantlabsai/ragas",
+          "url": "https://github.com/vibrantlabsai/ragas",
+          "description": "Supercharge Your LLM Application Evaluations 🚀",
+          "stars": 13669,
+          "language": "Python"
+        },
+        {
+          "name": "lm-sys/FastChat",
+          "url": "https://github.com/lm-sys/FastChat",
+          "description": "An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena.",
+          "stars": 39457,
+          "language": "Python"
+        },
+        {
+          "name": "stanford-futuredata/ARES",
+          "url": "https://github.com/stanford-futuredata/ARES",
+          "description": "Automated Evaluation of RAG Systems",
+          "stars": 707,
+          "language": "Python"
+        },
+        {
+          "name": "comet-ml/opik",
+          "url": "https://github.com/comet-ml/opik",
+          "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
+          "stars": 19086,
+          "language": "Python"
+        },
+        {
+          "name": "confident-ai/deepeval",
+          "url": "https://github.com/confident-ai/deepeval",
+          "description": "The LLM Evaluation Framework",
+          "stars": 15010,
+          "language": "Python"
+        },
+        {
+          "name": "langchain-ai/auto-evaluator",
+          "url": "https://github.com/langchain-ai/auto-evaluator",
+          "description": "",
+          "stars": 782,
+          "language": "TypeScript"
+        },
+        {
+          "name": "braintrustdata/autoevals",
+          "url": "https://github.com/braintrustdata/autoevals",
+          "description": "AutoEvals is a tool for quickly and easily evaluating AI model outputs using best practices.",
+          "stars": 872,
+          "language": "Python"
+        },
+        {
+          "name": "databricks/judges",
+          "url": "https://github.com/databricks/judges",
+          "description": "A small library of LLM judges",
+          "stars": 334,
+          "language": "Python"
+        },
+        {
+          "name": "microsoft/llm-as-judge",
+          "url": "https://github.com/microsoft/llm-as-judge",
+          "description": "A repository that uses LLMs to evaluate other LLMs in a structured way",
+          "stars": 24,
+          "language": "Python"
+        },
+        {
+          "name": "openai/evals",
+          "url": "https://github.com/openai/evals",
+          "description": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
+          "stars": 18281,
+          "language": "Python"
+        },
+        {
+          "name": "langchain-ai/openevals",
+          "url": "https://github.com/langchain-ai/openevals",
+          "description": "Readymade evaluators for your LLM apps",
+          "stars": 1038,
+          "language": "Python"
+        },
+        {
+          "name": "mlflow/mlflow",
+          "url": "https://github.com/mlflow/mlflow",
+          "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+          "stars": 25585,
+          "language": "Python"
+        },
+        {
+          "name": "evidentlyai/evidently",
+          "url": "https://github.com/evidentlyai/evidently",
+          "description": "Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics.",
+          "stars": 7426,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "truera/trulens",
+          "url": "https://github.com/truera/trulens",
+          "description": "Evaluation and Tracking for LLM Experiments and AI Agents",
+          "stars": 3270,
+          "language": "Python"
+        },
+        {
+          "name": "Arize-ai/phoenix",
+          "url": "https://github.com/Arize-ai/phoenix",
+          "description": "AI Observability & Evaluation",
+          "stars": 9444,
+          "language": "Python"
+        },
+        {
+          "name": "promptfoo/promptfoo",
+          "url": "https://github.com/promptfoo/promptfoo",
+          "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
+          "stars": 20616,
+          "language": "TypeScript"
+        },
+        {
+          "name": "asqi-engineer/asqi-engineer",
+          "url": "https://github.com/asqi-engineer/asqi-engineer",
+          "description": "ASQI (AI Solutions Quality Index) Engineer - run containerised AI tests and map to score cards!",
+          "stars": 57,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Browser Automation",
+      "description": "",
+      "count": 4,
+      "repositories": [
+        {
+          "name": "browser-use/browser-use",
+          "url": "https://github.com/browser-use/browser-use",
+          "description": "🌐 Make websites accessible for AI agents. Automate tasks online with ease.",
+          "stars": 90630,
+          "language": "Python"
+        },
+        {
+          "name": "steel-dev/steel-browser",
+          "url": "https://github.com/steel-dev/steel-browser",
+          "description": "🔥 Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about infrastructure.",
+          "stars": 6923,
+          "language": "TypeScript"
+        },
+        {
+          "name": "nanobrowser/nanobrowser",
+          "url": "https://github.com/nanobrowser/nanobrowser",
+          "description": "Open-Source Chrome extension for AI-powered web automation. Run multi-agent workflows using your own LLM API key. Alternative to OpenAI Operator.",
+          "stars": 12789,
+          "language": "TypeScript"
+        },
+        {
+          "name": "trycua/cua",
+          "url": "https://github.com/trycua/cua",
+          "description": "Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, and benchmarks to train and evaluate AI agents that can control full desktops (macOS, Linux, Windows).",
+          "stars": 14624,
+          "language": "HTML"
+        }
+      ]
+    },
+    {
+      "name": "NLP",
+      "description": "",
+      "count": 120,
+      "repositories": [
+        {
+          "name": "tpai/summary-gpt-bot",
+          "url": "https://github.com/tpai/summary-gpt-bot",
+          "description": "An AI-powered text summarization Telegram bot that generates concise summaries of text, URLs, PDFs, and YouTube videos.",
+          "stars": 234,
+          "language": "Python"
+        },
+        {
+          "name": "Significant-Gravitas/AutoGPT",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT",
+          "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+          "stars": 183813,
+          "language": "Python"
+        },
+        {
+          "name": "reworkd/AgentGPT",
+          "url": "https://github.com/reworkd/AgentGPT",
+          "description": "🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.",
+          "stars": 36037,
+          "language": "TypeScript"
+        },
+        {
+          "name": "approximatelabs/sketch",
+          "url": "https://github.com/approximatelabs/sketch",
+          "description": "AI code-writing assistant that understands data content",
+          "stars": 2281,
+          "language": "Python"
+        },
+        {
+          "name": "deepset-ai/haystack-demos",
+          "url": "https://github.com/deepset-ai/haystack-demos",
+          "description": "Fully working applications that demonstrate how to use Haystack to implement various use cases",
+          "stars": 136,
+          "language": "Python"
+        },
+        {
+          "name": "transitive-bullshit/yt-semantic-search",
+          "url": "https://github.com/transitive-bullshit/yt-semantic-search",
+          "description": "OpenAI-powered semantic search for any YouTube playlist – featuring the All-In Podcast. 💪",
+          "stars": 537,
+          "language": "TypeScript"
+        },
+        {
+          "name": "sebastianruder/NLP-progress",
+          "url": "https://github.com/sebastianruder/NLP-progress",
+          "description": "Repository to track the progress in Natural Language Processing (NLP), including the datasets and the current state-of-the-art for the most common NLP tasks.",
+          "stars": 22970,
+          "language": "Python"
+        },
+        {
+          "name": "cohere-ai/sandbox-conversant-lib",
+          "url": "https://github.com/cohere-ai/sandbox-conversant-lib",
+          "description": "Conversational AI tooling & personas built on Cohere's LLMs",
+          "stars": 175,
+          "language": "Python"
+        },
+        {
+          "name": "arjunpatel7/perfect-prompt",
+          "url": "https://github.com/arjunpatel7/perfect-prompt",
+          "description": "An approach to creating the perfect prompt for any image generation task.",
+          "stars": 28,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "vinush-vigneswaran/debait",
+          "url": "https://github.com/vinush-vigneswaran/debait",
+          "description": "An AI-system capable of debating complex topics using Cohere's API.",
+          "stars": 5,
+          "language": "Python"
+        },
+        {
+          "name": "Beenyaa/2022-cohere-hackathon-team-turing",
+          "url": "https://github.com/Beenyaa/2022-cohere-hackathon-team-turing",
+          "description": "",
+          "stars": 11,
+          "language": "Python"
+        },
+        {
+          "name": "a16z-infra/companion-app",
+          "url": "https://github.com/a16z-infra/companion-app",
+          "description": "AI companions with memory: a lightweight stack to create and host your own AI companions",
+          "stars": 5948,
+          "language": "TypeScript"
+        },
+        {
+          "name": "zylon-ai/private-gpt",
+          "url": "https://github.com/zylon-ai/private-gpt",
+          "description": "Interact with your documents using the power of GPT, 100% privately, no data leaks",
+          "stars": 57209,
+          "language": "Python"
+        },
+        {
+          "name": "QuivrHQ/quivr",
+          "url": "https://github.com/QuivrHQ/quivr",
+          "description": "Opiniated RAG for integrating GenAI in your apps 🧠   Focus on your product rather than the RAG. Easy integration in existing products with customisation!  Any LLM: GPT4, Groq, Llama. Any Vectorstore: PGVector, Faiss. Any Files. Anyway you want.",
+          "stars": 39122,
+          "language": "Python"
+        },
+        {
+          "name": "ShishirPatil/gorilla",
+          "url": "https://github.com/ShishirPatil/gorilla",
+          "description": "Gorilla: Training and Evaluating LLMs for Function Calls (Tool Calls)",
+          "stars": 12849,
+          "language": "Python"
+        },
+        {
+          "name": "khoj-ai/khoj",
+          "url": "https://github.com/khoj-ai/khoj",
+          "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
+          "stars": 34272,
+          "language": "Python"
+        },
+        {
+          "name": "ricklamers/shell-ai",
+          "url": "https://github.com/ricklamers/shell-ai",
+          "description": "LangChain powered shell command generator and runner CLI",
+          "stars": 1154,
+          "language": "Python"
+        },
+        {
+          "name": "mem0ai/mem0",
+          "url": "https://github.com/mem0ai/mem0",
+          "description": "Universal memory layer for AI Agents",
+          "stars": 54193,
+          "language": "Python"
+        },
+        {
+          "name": "eugeneyan/open-llms",
+          "url": "https://github.com/eugeneyan/open-llms",
+          "description": "📋 A list of open LLMs available for commercial use.",
+          "stars": 12739,
+          "language": null
+        },
+        {
+          "name": "LAION-AI/Open-Assistant",
+          "url": "https://github.com/LAION-AI/Open-Assistant",
+          "description": "OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so.",
+          "stars": 37416,
+          "language": "Python"
+        },
+        {
+          "name": "AntonOsika/gpt-engineer",
+          "url": "https://github.com/AntonOsika/gpt-engineer",
+          "description": "CLI platform to experiment with codegen. Precursor to: https://lovable.dev",
+          "stars": 55221,
+          "language": "Python"
+        },
+        {
+          "name": "fauxpilot/fauxpilot",
+          "url": "https://github.com/fauxpilot/fauxpilot",
+          "description": "FauxPilot - an open-source alternative to GitHub Copilot server",
+          "stars": 14746,
+          "language": "Python"
+        },
+        {
+          "name": "microsoft/promptflow",
+          "url": "https://github.com/microsoft/promptflow",
+          "description": "Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.",
+          "stars": 11110,
+          "language": "Python"
+        },
+        {
+          "name": "openinterpreter/open-interpreter",
+          "url": "https://github.com/openinterpreter/open-interpreter",
+          "description": "A natural language interface for computers",
+          "stars": 63329,
+          "language": "Python"
+        },
+        {
+          "name": "spdustin/ChatGPT-AutoExpert",
+          "url": "https://github.com/spdustin/ChatGPT-AutoExpert",
+          "description": "🚀🧠💬 Supercharged Custom Instructions for ChatGPT (non-coding) and ChatGPT Advanced Data Analysis (coding). ",
+          "stars": 6655,
+          "language": "JavaScript"
+        },
+        {
+          "name": "Pythagora-io/gpt-pilot",
+          "url": "https://github.com/Pythagora-io/gpt-pilot",
+          "description": "The first real AI developer",
+          "stars": 33776,
+          "language": "Python"
+        },
+        {
+          "name": "arc53/DocsGPT",
+          "url": "https://github.com/arc53/DocsGPT",
+          "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.",
+          "stars": 17856,
+          "language": "Python"
+        },
+        {
+          "name": "mpoon/gpt-repository-loader",
+          "url": "https://github.com/mpoon/gpt-repository-loader",
+          "description": "Convert code repos into an LLM prompt-friendly format. Mostly built by GPT-4.",
+          "stars": 2972,
+          "language": "Python"
+        },
+        {
+          "name": "JinghaoZhao/GPT-Code-Learner",
+          "url": "https://github.com/JinghaoZhao/GPT-Code-Learner",
+          "description": "Learn A Repo Interactively with GPT",
+          "stars": 198,
+          "language": "Python"
+        },
+        {
+          "name": "mahnoor-shahid/nilm_analyzer",
+          "url": "https://github.com/mahnoor-shahid/nilm_analyzer",
+          "description": "Simple, fast and handy data loaders for NILM datasets to explore the data at convenience, provided with basic transformations like resampling, normalization and extract activities by thresholding.",
+          "stars": 41,
+          "language": "Python"
+        },
+        {
+          "name": "kaydotai/kay",
+          "url": "https://github.com/kaydotai/kay",
+          "description": "",
+          "stars": 111,
+          "language": "Python"
+        },
+        {
+          "name": "langchain-ai/opengpts",
+          "url": "https://github.com/langchain-ai/opengpts",
+          "description": "",
+          "stars": 6750,
+          "language": "Rich Text Format"
+        },
+        {
+          "name": "datalab-to/marker",
+          "url": "https://github.com/datalab-to/marker",
+          "description": "Convert PDF to markdown + JSON quickly with high accuracy",
+          "stars": 34415,
+          "language": "Python"
+        },
+        {
+          "name": "run-llama/rags",
+          "url": "https://github.com/run-llama/rags",
+          "description": "Build ChatGPT over your data, all with natural language",
+          "stars": 6529,
+          "language": "Python"
+        },
+        {
+          "name": "code-kern-ai/refinery",
+          "url": "https://github.com/code-kern-ai/refinery",
+          "description": "The data scientist's open-source choice to scale, assess and maintain natural language data. Treat training data like a software artifact.",
+          "stars": 1470,
+          "language": "Python"
+        },
+        {
+          "name": "philschmid/clipper.js",
+          "url": "https://github.com/philschmid/clipper.js",
+          "description": "HTML to Markdown converter and crawler. ",
+          "stars": 618,
+          "language": "TypeScript"
+        },
+        {
+          "name": "trevorhobenshield/twitter-api-client",
+          "url": "https://github.com/trevorhobenshield/twitter-api-client",
+          "description": "Implementation of X/Twitter v1, v2, and GraphQL APIs",
+          "stars": 1882,
+          "language": "Python"
+        },
+        {
+          "name": "microsoft/BotBuilder-Samples",
+          "url": "https://github.com/microsoft/BotBuilder-Samples",
+          "description": "Welcome to the Bot Framework samples repository. Here you will find task-focused samples in C#, JavaScript/TypeScript, and Python to help you get started with the Bot Framework SDK!",
+          "stars": 4506,
+          "language": "HTML"
+        },
+        {
+          "name": "gkamradt/ChunkViz",
+          "url": "https://github.com/gkamradt/ChunkViz",
+          "description": "Visualize Different Text Splitting Methods",
+          "stars": 341,
+          "language": "JavaScript"
+        },
+        {
+          "name": "crewAIInc/crewAI",
+          "url": "https://github.com/crewAIInc/crewAI",
+          "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+          "stars": 50052,
+          "language": "Python"
+        },
+        {
+          "name": "TheR1D/shell_gpt",
+          "url": "https://github.com/TheR1D/shell_gpt",
+          "description": "A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish your tasks faster and more efficiently.",
+          "stars": 12017,
+          "language": "Python"
+        },
+        {
+          "name": "danielmiessler/Fabric",
+          "url": "https://github.com/danielmiessler/Fabric",
+          "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+          "stars": 41086,
+          "language": "Go"
+        },
+        {
+          "name": "athina-ai/athina-evals",
+          "url": "https://github.com/athina-ai/athina-evals",
+          "description": "Python SDK for running evaluations on LLM generated responses",
+          "stars": 299,
+          "language": "Python"
+        },
+        {
+          "name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "description": "LLM inference in C/C++",
+          "stars": 106878,
+          "language": "C++"
+        },
+        {
+          "name": "SciPhi-AI/R2R",
+          "url": "https://github.com/SciPhi-AI/R2R",
+          "description": "SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API.",
+          "stars": 7778,
+          "language": "Python"
+        },
+        {
+          "name": "mshumer/gpt-prompt-engineer",
+          "url": "https://github.com/mshumer/gpt-prompt-engineer",
+          "description": "",
+          "stars": 9659,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "lavague-ai/LaVague",
+          "url": "https://github.com/lavague-ai/LaVague",
+          "description": "Large Action Model framework to develop AI Web Agents",
+          "stars": 6327,
+          "language": "Python"
+        },
+        {
+          "name": "openai/openai-cookbook",
+          "url": "https://github.com/openai/openai-cookbook",
+          "description": "Examples and guides for using the OpenAI API",
+          "stars": 73026,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "stitionai/devika",
+          "url": "https://github.com/stitionai/devika",
+          "description": "Devika is the first open-source implementation of an Agentic Software Engineer. Initially started as an open-source alternative to Devin.",
+          "stars": 19501,
+          "language": "Python"
+        },
+        {
+          "name": "developersdigest/llm-answer-engine",
+          "url": "https://github.com/developersdigest/llm-answer-engine",
+          "description": "Perplexity Inspired Answer Engine",
+          "stars": 5019,
+          "language": "TypeScript"
+        },
+        {
+          "name": "google-gemini/cookbook",
+          "url": "https://github.com/google-gemini/cookbook",
+          "description": "Examples and guides for using the Gemini API",
+          "stars": 17098,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "Aider-AI/aider",
+          "url": "https://github.com/Aider-AI/aider",
+          "description": "aider is AI pair programming in your terminal",
+          "stars": 44000,
+          "language": "Python"
+        },
+        {
+          "name": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
+          "stars": 79093,
+          "language": "Python"
+        },
+        {
+          "name": "emcf/thepipe",
+          "url": "https://github.com/emcf/thepipe",
+          "description": "Get clean data from tricky documents, powered by vision-language models ⚡",
+          "stars": 1522,
+          "language": "Python"
+        },
+        {
+          "name": "aquadash/TripPlanner",
+          "url": "https://github.com/aquadash/TripPlanner",
+          "description": "The official TourMate repository for GovHack 2023",
+          "stars": 2,
+          "language": "Python"
+        },
+        {
+          "name": "Azure-For-Everyone/sk-hotelfiltering",
+          "url": "https://github.com/Azure-For-Everyone/sk-hotelfiltering",
+          "description": "An example of how to use Semantic Kernel as part of a Hotel booking website for filtering hotels using natural language.",
+          "stars": 5,
+          "language": "JavaScript"
+        },
+        {
+          "name": "ScrapeGraphAI/Scrapegraph-ai",
+          "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
+          "description": "Python scraper based on AI",
+          "stars": 23401,
+          "language": "Python"
+        },
+        {
+          "name": "Skyvern-AI/skyvern",
+          "url": "https://github.com/Skyvern-AI/skyvern",
+          "description": "Automate browser based workflows with AI",
+          "stars": 21396,
+          "language": "Python"
+        },
+        {
+          "name": "metaloozee/quickvid",
+          "url": "https://github.com/metaloozee/quickvid",
+          "description": "Summarize, Verify & Chat with any YouTube video in seconds.",
+          "stars": 173,
+          "language": "TypeScript"
+        },
+        {
+          "name": "The-PR-Agent/pr-agent",
+          "url": "https://github.com/The-PR-Agent/pr-agent",
+          "description": "🚀 PR Agent: The Original Open-Source PR Reviewer.  | This repo is not the Qodo free tier! Try Qodo free tier, click the link",
+          "stars": 11016,
+          "language": "Python"
+        },
+        {
+          "name": "reworkd/tarsier",
+          "url": "https://github.com/reworkd/tarsier",
+          "description": "Vision utilities for web interaction agents 👀",
+          "stars": 1759,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "truefoundry/cognita",
+          "url": "https://github.com/truefoundry/cognita",
+          "description": "RAG (Retrieval Augmented Generation) Framework for building modular, open source applications for production by TrueFoundry ",
+          "stars": 4409,
+          "language": "Python"
+        },
+        {
+          "name": "deepspeedai/DeepSpeed",
+          "url": "https://github.com/deepspeedai/DeepSpeed",
+          "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
+          "stars": 42198,
+          "language": "Python"
+        },
+        {
+          "name": "Doriandarko/maestro",
+          "url": "https://github.com/Doriandarko/maestro",
+          "description": "A framework for Claude Opus to intelligently orchestrate subagents.",
+          "stars": 4335,
+          "language": "Python"
+        },
+        {
+          "name": "neo4j-labs/llm-graph-builder",
+          "url": "https://github.com/neo4j-labs/llm-graph-builder",
+          "description": "Neo4j graph construction from unstructured data using LLMs",
+          "stars": 4643,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "microsoft/graphrag",
+          "url": "https://github.com/microsoft/graphrag",
+          "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
+          "stars": 32533,
+          "language": "Python"
+        },
+        {
+          "name": "hiyouga/LlamaFactory",
+          "url": "https://github.com/hiyouga/LlamaFactory",
+          "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+          "stars": 70669,
+          "language": "Python"
+        },
+        {
+          "name": "apify/crawlee",
+          "url": "https://github.com/apify/crawlee",
+          "description": "Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with Puppeteer, Playwright, Cheerio, JSDOM, and raw HTTP. Both headful and headless mode. With proxy rotation.",
+          "stars": 22980,
+          "language": "TypeScript"
+        },
+        {
+          "name": "neuml/txtai",
+          "url": "https://github.com/neuml/txtai",
+          "description": "💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows",
+          "stars": 12426,
+          "language": "Python"
+        },
+        {
+          "name": "InternLM/MindSearch",
+          "url": "https://github.com/InternLM/MindSearch",
+          "description": "🔍 An LLM-based Multi-agent Framework of Web Search Engine (like Perplexity.ai Pro and SearchGPT)",
+          "stars": 6850,
+          "language": "JavaScript"
+        },
+        {
+          "name": "ComposioHQ/composio",
+          "url": "https://github.com/ComposioHQ/composio",
+          "description": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
+          "stars": 27930,
+          "language": "TypeScript"
+        },
+        {
+          "name": "decodingai-magazine/llm-twin-course",
+          "url": "https://github.com/decodingai-magazine/llm-twin-course",
+          "description": "🤖 𝗟𝗲𝗮𝗿𝗻 for 𝗳𝗿𝗲𝗲 how to 𝗯𝘂𝗶𝗹𝗱 an end-to-end 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻-𝗿𝗲𝗮𝗱𝘆 𝗟𝗟𝗠 & 𝗥𝗔𝗚 𝘀𝘆𝘀𝘁𝗲𝗺 using 𝗟𝗟𝗠𝗢𝗽𝘀 best practices: ~ 𝘴𝘰𝘶𝘳𝘤𝘦 𝘤𝘰𝘥𝘦 + 12 𝘩𝘢𝘯𝘥𝘴-𝘰𝘯 𝘭𝘦𝘴𝘴𝘰𝘯𝘴",
+          "stars": 4331,
+          "language": "Python"
+        },
+        {
+          "name": "feder-cr/Jobs_Applier_AI_Agent_AIHawk",
+          "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk",
+          "description": "AIHawk aims to easy job hunt process by automating the job application process. Utilizing artificial intelligence, it enables users to apply for multiple jobs in a tailored way.",
+          "stars": 29722,
+          "language": "Python"
+        },
+        {
+          "name": "Cinnamon/kotaemon",
+          "url": "https://github.com/Cinnamon/kotaemon",
+          "description": "An open-source RAG-based tool for chatting with your documents.",
+          "stars": 25314,
+          "language": "Python"
+        },
+        {
+          "name": "anthropics/courses",
+          "url": "https://github.com/anthropics/courses",
+          "description": "Anthropic's educational courses",
+          "stars": 20898,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "QwenLM/Qwen3-VL",
+          "url": "https://github.com/QwenLM/Qwen3-VL",
+          "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.",
+          "stars": 19060,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "anthropics/claude-quickstarts",
+          "url": "https://github.com/anthropics/claude-quickstarts",
+          "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
+          "stars": 16325,
+          "language": "Python"
+        },
+        {
+          "name": "starpig1129/DATAGEN",
+          "url": "https://github.com/starpig1129/DATAGEN",
+          "description": "DATAGEN: AI-driven multi-agent research assistant automating hypothesis generation, data analysis, and report writing. ",
+          "stars": 1701,
+          "language": "Python"
+        },
+        {
+          "name": "Future-House/paper-qa",
+          "url": "https://github.com/Future-House/paper-qa",
+          "description": "High accuracy RAG for answering questions from scientific documents with citations",
+          "stars": 8422,
+          "language": "Python"
+        },
+        {
+          "name": "agent0ai/agent-zero",
+          "url": "https://github.com/agent0ai/agent-zero",
+          "description": "Agent Zero AI framework",
+          "stars": 17320,
+          "language": "Python"
+        },
+        {
+          "name": "Nutlope/llamacoder",
+          "url": "https://github.com/Nutlope/llamacoder",
+          "description": "Open source Claude Artifacts – built with Llama 3.1 405B",
+          "stars": 6910,
+          "language": "TypeScript"
+        },
+        {
+          "name": "ragapp/ragapp",
+          "url": "https://github.com/ragapp/ragapp",
+          "description": "The easiest way to use Agentic RAG in any enterprise",
+          "stars": 4429,
+          "language": "TypeScript"
+        },
+        {
+          "name": "Nachoeigu/agentic-customer-service-medical-clinic",
+          "url": "https://github.com/Nachoeigu/agentic-customer-service-medical-clinic",
+          "description": "This software contains an agent based on LangGraph & LangChain for solving general requests in the Whatsapp channel of this medical clinic",
+          "stars": 215,
+          "language": "Python"
+        },
+        {
+          "name": "run-llama/llama_cloud_services",
+          "url": "https://github.com/run-llama/llama_cloud_services",
+          "description": "Knowledge Agents and Management in the Cloud",
+          "stars": 4251,
+          "language": "TypeScript"
+        },
+        {
+          "name": "QiuYannnn/Local-File-Organizer",
+          "url": "https://github.com/QiuYannnn/Local-File-Organizer",
+          "description": "An AI-powered file management tool that ensures privacy by organizing local texts, images. Using Llama3.2 3B and Llava v1.6 models with the Nexa SDK, it intuitively scans, restructures, and organizes files for quick, seamless access and easy retrieval.",
+          "stars": 3189,
+          "language": "Python"
+        },
+        {
+          "name": "NirDiamant/Controllable-RAG-Agent",
+          "url": "https://github.com/NirDiamant/Controllable-RAG-Agent",
+          "description": "This repository provides an advanced Retrieval-Augmented Generation (RAG) solution for complex question answering. It uses sophisticated graph based algorithm to handle the tasks.",
+          "stars": 1586,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "mckaywrigley/slack-customer-service-ai-agent",
+          "url": "https://github.com/mckaywrigley/slack-customer-service-ai-agent",
+          "description": "",
+          "stars": 60,
+          "language": "TypeScript"
+        },
+        {
+          "name": "Doriandarko/o1-engineer",
+          "url": "https://github.com/Doriandarko/o1-engineer",
+          "description": "o1-engineer is a command-line tool designed to assist developers in managing and interacting with their projects efficiently. Leveraging the power of OpenAI's API, this tool provides functionalities such as code generation, file editing, and project planning to streamline your development workflow.",
+          "stars": 2853,
+          "language": "Python"
+        },
+        {
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "🔥 The API to search, scrape, and interact with the web for AI",
+          "stars": 112566,
+          "language": "TypeScript"
+        },
+        {
+          "name": "KruxAI/ragbuilder",
+          "url": "https://github.com/KruxAI/ragbuilder",
+          "description": "A toolkit to create optimal Production-readyRetrieval Augmented Generation(RAG) setup for your data",
+          "stars": 1533,
+          "language": "Python"
+        },
+        {
+          "name": "verazuo/jailbreak_llms",
+          "url": "https://github.com/verazuo/jailbreak_llms",
+          "description": "[CCS'24] A dataset consists of 15,140 ChatGPT prompts from Reddit, Discord, websites, and open-source datasets (including 1,405 jailbreak prompts).",
+          "stars": 3648,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "livekit/agents",
+          "url": "https://github.com/livekit/agents",
+          "description": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
+          "stars": 10232,
+          "language": "Python"
+        },
+        {
+          "name": "openai/swarm",
+          "url": "https://github.com/openai/swarm",
+          "description": "Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",
+          "stars": 21394,
+          "language": "Python"
+        },
+        {
+          "name": "TEN-framework/ten-framework",
+          "url": "https://github.com/TEN-framework/ten-framework",
+          "description": " Open-source framework for conversational voice AI agents",
+          "stars": 10449,
+          "language": "Python"
+        },
+        {
+          "name": "lancedb/vectordb-recipes",
+          "url": "https://github.com/lancedb/vectordb-recipes",
+          "description": "Resource, examples & tutorials for multimodal AI, RAG and agents using vector search and LLMs",
+          "stars": 944,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "togethercomputer/together-cookbook",
+          "url": "https://github.com/togethercomputer/together-cookbook",
+          "description": "A collection of notebooks/recipes showcasing usecases of open-source models with Together AI.",
+          "stars": 1126,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "yamadashy/repomix",
+          "url": "https://github.com/yamadashy/repomix",
+          "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
+          "stars": 23950,
+          "language": "TypeScript"
+        },
+        {
+          "name": "getzep/zep",
+          "url": "https://github.com/getzep/zep",
+          "description": "Zep | Examples, Integrations, & More",
+          "stars": 4492,
+          "language": "Python"
+        },
+        {
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Web UI for training and running open models like Gemma 4, Qwen3.6, DeepSeek, gpt-oss locally.",
+          "stars": 63087,
+          "language": "Python"
+        },
+        {
+          "name": "vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "stars": 78292,
+          "language": "Python"
+        },
+        {
+          "name": "rasbt/LLMs-from-scratch",
+          "url": "https://github.com/rasbt/LLMs-from-scratch",
+          "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+          "stars": 91557,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "OpenHands/OpenHands",
+          "url": "https://github.com/OpenHands/OpenHands",
+          "description": "🙌 OpenHands: AI-Driven Development",
+          "stars": 72155,
+          "language": "Python"
+        },
+        {
+          "name": "microsoft/TinyTroupe",
+          "url": "https://github.com/microsoft/TinyTroupe",
+          "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
+          "stars": 7414,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "pemistahl/lingua-py",
+          "url": "https://github.com/pemistahl/lingua-py",
+          "description": "The most accurate natural language detection library for Python, suitable for short text and mixed-language text",
+          "stars": 1706,
+          "language": "Python"
+        },
+        {
+          "name": "souzatharsis/podcastfy",
+          "url": "https://github.com/souzatharsis/podcastfy",
+          "description": "An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI",
+          "stars": 6245,
+          "language": "Python"
+        },
+        {
+          "name": "huggingface/smol-course",
+          "url": "https://github.com/huggingface/smol-course",
+          "description": "A course on aligning smol models.",
+          "stars": 6635,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "elizaOS/eliza",
+          "url": "https://github.com/elizaOS/eliza",
+          "description": "Autonomous agents for everyone",
+          "stars": 18250,
+          "language": "TypeScript"
+        },
+        {
+          "name": "lobehub/lobehub",
+          "url": "https://github.com/lobehub/lobehub",
+          "description": "The ultimate space for work and life — to find, build, and collaborate with agent teammates that grow with you. We are taking agent harness to the next level — enabling multi-agent collaboration, effortless agent team design, and introducing agents as the unit of work interaction.",
+          "stars": 75715,
+          "language": "TypeScript"
+        },
+        {
+          "name": "callmesora/llmops-python-package",
+          "url": "https://github.com/callmesora/llmops-python-package",
+          "description": "Kickstart your LLMOps initiative with a flexible, robust, and productive Python package.",
+          "stars": 895,
+          "language": "Python"
+        },
+        {
+          "name": "fmind/mlops-python-package",
+          "url": "https://github.com/fmind/mlops-python-package",
+          "description": "A comprehensive Python package template to kickstart and standardize your MLOps initiatives and data pipelines.",
+          "stars": 1408,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "Doriandarko/claude-engineer",
+          "url": "https://github.com/Doriandarko/claude-engineer",
+          "description": "Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.This framework enables Claude to generate and manage its own tools, continuously expanding its capabilities through conversation. Available both as a CLI and a modern web interface",
+          "stars": 11167,
+          "language": "Python"
+        },
+        {
+          "name": "google-gemini/live-api-web-console",
+          "url": "https://github.com/google-gemini/live-api-web-console",
+          "description": "A react-based starter app for using the Live API over websockets with Gemini",
+          "stars": 2532,
+          "language": "TypeScript"
+        },
+        {
+          "name": "blorm-network/ZerePy",
+          "url": "https://github.com/blorm-network/ZerePy",
+          "description": "ZerePy an open-source framework for AI agents written in Python",
+          "stars": 578,
+          "language": "Python"
+        },
+        {
+          "name": "deepseek-ai/DeepSeek-V3",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+          "description": "",
+          "stars": 102950,
+          "language": "Python"
+        },
+        {
+          "name": "virattt/ai-hedge-fund",
+          "url": "https://github.com/virattt/ai-hedge-fund",
+          "description": "An AI Hedge Fund Team",
+          "stars": 57454,
+          "language": "Python"
+        },
+        {
+          "name": "Mintplex-Labs/anything-llm",
+          "url": "https://github.com/Mintplex-Labs/anything-llm",
+          "description": "The all-in-one AI productivity accelerator. On device and privacy first with no annoying setup or configuration.",
+          "stars": 59082,
+          "language": "JavaScript"
+        },
+        {
+          "name": "pathwaycom/llm-app",
+          "url": "https://github.com/pathwaycom/llm-app",
+          "description": "Ready-to-run cloud templates for RAG, AI pipelines, and enterprise search with live data. 🐳Docker-friendly.⚡Always in sync with Sharepoint, Google Drive, S3, Kafka, PostgreSQL, real-time data APIs, and more.",
+          "stars": 59906,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "HKUDS/LightRAG",
+          "url": "https://github.com/HKUDS/LightRAG",
+          "description": "[EMNLP2025] \"LightRAG: Simple and Fast Retrieval-Augmented Generation\"",
+          "stars": 34376,
+          "language": "Python"
+        },
+        {
+          "name": "google/langextract",
+          "url": "https://github.com/google/langextract",
+          "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+          "stars": 35923,
+          "language": "Python"
+        },
+        {
+          "name": "HKUDS/RAG-Anything",
+          "url": "https://github.com/HKUDS/RAG-Anything",
+          "description": "\"RAG-Anything: All-in-One RAG Framework\"",
+          "stars": 18944,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Monitoring",
+      "description": "",
+      "count": 3,
+      "repositories": [
+        {
+          "name": "prometheus/prometheus",
+          "url": "https://github.com/prometheus/prometheus",
+          "description": "The Prometheus monitoring system and time series database.",
+          "stars": 63806,
+          "language": "Go"
+        },
+        {
+          "name": "gitleaks/gitleaks",
+          "url": "https://github.com/gitleaks/gitleaks",
+          "description": "Find secrets with Gitleaks 🔑",
+          "stars": 26315,
+          "language": "Go"
+        },
+        {
+          "name": "trufflesecurity/trufflehog",
+          "url": "https://github.com/trufflesecurity/trufflehog",
+          "description": "Find, verify, and analyze leaked credentials",
+          "stars": 25928,
+          "language": "Go"
+        }
+      ]
+    },
+    {
+      "name": "Computer Vision",
+      "description": "",
+      "count": 43,
+      "repositories": [
+        {
+          "name": "timothybrooks/instruct-pix2pix",
+          "url": "https://github.com/timothybrooks/instruct-pix2pix",
+          "description": "",
+          "stars": 6877,
+          "language": "Python"
+        },
+        {
+          "name": "qubvel-org/segmentation_models.pytorch",
+          "url": "https://github.com/qubvel-org/segmentation_models.pytorch",
+          "description": "Semantic segmentation models with 500+ pretrained convolutional and transformer-based backbones.",
+          "stars": 11510,
+          "language": "Python"
+        },
+        {
+          "name": "geekyutao/Inpaint-Anything",
+          "url": "https://github.com/geekyutao/Inpaint-Anything",
+          "description": "Inpaint anything using Segment Anything and inpainting models.",
+          "stars": 7624,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "junyanz/pytorch-CycleGAN-and-pix2pix",
+          "url": "https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix",
+          "description": "Image-to-Image Translation in PyTorch",
+          "stars": 25095,
+          "language": "Python"
+        },
+        {
+          "name": "danielgatis/rembg",
+          "url": "https://github.com/danielgatis/rembg",
+          "description": "Rembg is a tool to remove images background",
+          "stars": 22718,
+          "language": "Python"
+        },
+        {
+          "name": "salesforce/BLIP",
+          "url": "https://github.com/salesforce/BLIP",
+          "description": "PyTorch code for BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation  ",
+          "stars": 5700,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "invoke-ai/InvokeAI",
+          "url": "https://github.com/invoke-ai/InvokeAI",
+          "description": "Invoke is a leading creative engine for Stable Diffusion models, empowering professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry leading WebUI, and serves as the foundation for multiple commercial products.",
+          "stars": 27062,
+          "language": "TypeScript"
+        },
+        {
+          "name": "TheLastBen/fast-stable-diffusion",
+          "url": "https://github.com/TheLastBen/fast-stable-diffusion",
+          "description": "fast-stable-diffusion + DreamBooth",
+          "stars": 7908,
+          "language": "Python"
+        },
+        {
+          "name": "dmarx/video-killed-the-radio-star",
+          "url": "https://github.com/dmarx/video-killed-the-radio-star",
+          "description": "Notebook and tools for end-to-end automation of music video production with generative AI",
+          "stars": 217,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "lucidrains/video-diffusion-pytorch",
+          "url": "https://github.com/lucidrains/video-diffusion-pytorch",
+          "description": "Implementation of Video Diffusion Models, Jonathan Ho's new paper extending DDPMs to Video Generation - in Pytorch",
+          "stars": 1383,
+          "language": "Python"
+        },
+        {
+          "name": "lucidrains/DALLE2-pytorch",
+          "url": "https://github.com/lucidrains/DALLE2-pytorch",
+          "description": "Implementation of DALL-E 2, OpenAI's updated text-to-image synthesis neural network,  in Pytorch",
+          "stars": 11319,
+          "language": "Python"
+        },
+        {
+          "name": "AUTOMATIC1111/stable-diffusion-webui",
+          "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+          "description": "Stable Diffusion web UI",
+          "stars": 162638,
+          "language": "Python"
+        },
+        {
+          "name": "sczhou/CodeFormer",
+          "url": "https://github.com/sczhou/CodeFormer",
+          "description": "[NeurIPS 2022] Towards Robust Blind Face Restoration with Codebook Lookup Transformer",
+          "stars": 17935,
+          "language": "Python"
+        },
+        {
+          "name": "nateraw/stable-diffusion-videos",
+          "url": "https://github.com/nateraw/stable-diffusion-videos",
+          "description": "Create 🔥 videos with Stable Diffusion by exploring the latent space and morphing between text prompts",
+          "stars": 4684,
+          "language": "Python"
+        },
+        {
+          "name": "huggingface/diffusion-models-class",
+          "url": "https://github.com/huggingface/diffusion-models-class",
+          "description": "Materials for the Hugging Face Diffusion Models Course",
+          "stars": 4311,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "roboflow/supervision",
+          "url": "https://github.com/roboflow/supervision",
+          "description": "We write your reusable computer vision tools. 💜",
+          "stars": 38244,
+          "language": "Python"
+        },
+        {
+          "name": "facebookresearch/nougat",
+          "url": "https://github.com/facebookresearch/nougat",
+          "description": "Implementation of Nougat Neural Optical Understanding for Academic Documents",
+          "stars": 9940,
+          "language": "Python"
+        },
+        {
+          "name": "facebookresearch/detectron2",
+          "url": "https://github.com/facebookresearch/detectron2",
+          "description": "Detectron2 is a platform for object detection, segmentation and other visual recognition tasks.",
+          "stars": 34422,
+          "language": "Python"
+        },
+        {
+          "name": "eladrich/pixel2style2pixel",
+          "url": "https://github.com/eladrich/pixel2style2pixel",
+          "description": "Official Implementation for \"Encoding in Style: a StyleGAN Encoder for Image-to-Image Translation\" (CVPR 2021) presenting the pixel2style2pixel (pSp) framework",
+          "stars": 3273,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "Janspiry/Palette-Image-to-Image-Diffusion-Models",
+          "url": "https://github.com/Janspiry/Palette-Image-to-Image-Diffusion-Models",
+          "description": "Unofficial implementation of Palette: Image-to-Image Diffusion Models by Pytorch",
+          "stars": 1811,
+          "language": "Python"
+        },
+        {
+          "name": "NVlabs/SPADE",
+          "url": "https://github.com/NVlabs/SPADE",
+          "description": "Semantic Image Synthesis with SPADE",
+          "stars": 7709,
+          "language": "Python"
+        },
+        {
+          "name": "pix2pixzero/pix2pix-zero",
+          "url": "https://github.com/pix2pixzero/pix2pix-zero",
+          "description": " Zero-shot Image-to-Image Translation  [SIGGRAPH 2023]",
+          "stars": 1145,
+          "language": "Python"
+        },
+        {
+          "name": "POSTECH-CVLab/PyTorch-StudioGAN",
+          "url": "https://github.com/POSTECH-CVLab/PyTorch-StudioGAN",
+          "description": "StudioGAN is a Pytorch library providing implementations of representative Generative Adversarial Networks (GANs) for conditional/unconditional image generation.",
+          "stars": 3493,
+          "language": "Python"
+        },
+        {
+          "name": "Deci-AI/super-gradients",
+          "url": "https://github.com/Deci-AI/super-gradients",
+          "description": "Easily train or fine-tune SOTA computer vision models with one open source training library. The home of Yolo-NAS.",
+          "stars": 5026,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "IDEA-Research/T-Rex",
+          "url": "https://github.com/IDEA-Research/T-Rex",
+          "description": "[ECCV2024] API code for T-Rex2: Towards Generic Object Detection via Text-Visual Prompt Synergy",
+          "stars": 2656,
+          "language": "Python"
+        },
+        {
+          "name": "WongKinYiu/yolov9",
+          "url": "https://github.com/WongKinYiu/yolov9",
+          "description": "Implementation of paper - YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information",
+          "stars": 9524,
+          "language": "Python"
+        },
+        {
+          "name": "Comfy-Org/ComfyUI",
+          "url": "https://github.com/Comfy-Org/ComfyUI",
+          "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.",
+          "stars": 110272,
+          "language": "Python"
+        },
+        {
+          "name": "lyuwenyu/RT-DETR",
+          "url": "https://github.com/lyuwenyu/RT-DETR",
+          "description": "[CVPR 2024] Official RT-DETR (RTDETR paddle pytorch), Real-Time DEtection TRansformer, DETRs Beat YOLOs on Real-time Object Detection. 🔥 🔥 🔥 ",
+          "stars": 5135,
+          "language": "Python"
+        },
+        {
+          "name": "ceruleandeep/ComfyUI-LLaVA-Captioner",
+          "url": "https://github.com/ceruleandeep/ComfyUI-LLaVA-Captioner",
+          "description": "A ComfyUI extension for chatting with your images with LLaVA. Runs locally, no external services, no filter.",
+          "stars": 143,
+          "language": "Python"
+        },
+        {
+          "name": "zai-org/CogVLM",
+          "url": "https://github.com/zai-org/CogVLM",
+          "description": "a state-of-the-art-level open visual language model | 多模态预训练模型",
+          "stars": 6739,
+          "language": "Python"
+        },
+        {
+          "name": "roboflow/notebooks",
+          "url": "https://github.com/roboflow/notebooks",
+          "description": "A collection of tutorials on state-of-the-art computer vision models and techniques. Explore everything from foundational architectures like ResNet to cutting-edge models like RF-DETR, YOLO11, SAM 3, and Qwen3-VL.",
+          "stars": 9350,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "zai-org/CogVLM2",
+          "url": "https://github.com/zai-org/CogVLM2",
+          "description": "GPT4V-level open-source multi-modal model based on Llama3-8B",
+          "stars": 2437,
+          "language": "Python"
+        },
+        {
+          "name": "hacksider/Deep-Live-Cam",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "description": "real time face swap and one-click video deepfake with only a single image",
+          "stars": 92361,
+          "language": "Python"
+        },
+        {
+          "name": "OpenBMB/MiniCPM-o",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "description": "A Gemini 2.5 Flash Level MLLM for Vision, Speech, and Full-Duplex Multimodal Live Streaming on Your Phone",
+          "stars": 24409,
+          "language": "Python"
+        },
+        {
+          "name": "deepfakes/faceswap",
+          "url": "https://github.com/deepfakes/faceswap",
+          "description": "Deepfakes Software For All",
+          "stars": 55192,
+          "language": "Python"
+        },
+        {
+          "name": "Zeyi-Lin/HivisionIDPhotos",
+          "url": "https://github.com/Zeyi-Lin/HivisionIDPhotos",
+          "description": "⚡️HivisionIDPhotos: a lightweight and efficient AI ID photos tools. 一个轻量级的AI证件照制作算法。",
+          "stars": 21047,
+          "language": "Python"
+        },
+        {
+          "name": "zai-org/CogVideo",
+          "url": "https://github.com/zai-org/CogVideo",
+          "description": "text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)",
+          "stars": 12683,
+          "language": "Python"
+        },
+        {
+          "name": "ultralytics/ultralytics",
+          "url": "https://github.com/ultralytics/ultralytics",
+          "description": "Ultralytics YOLO 🚀",
+          "stars": 56478,
+          "language": "Python"
+        },
+        {
+          "name": "Nutlope/llama-ocr",
+          "url": "https://github.com/Nutlope/llama-ocr",
+          "description": "Document to Markdown OCR library with Llama 3.2 vision",
+          "stars": 2430,
+          "language": "TypeScript"
+        },
+        {
+          "name": "Lightricks/LTX-Video",
+          "url": "https://github.com/Lightricks/LTX-Video",
+          "description": "Official repository for LTX-Video",
+          "stars": 10117,
+          "language": "Python"
+        },
+        {
+          "name": "SkyworkAI/SkyReels-V2",
+          "url": "https://github.com/SkyworkAI/SkyReels-V2",
+          "description": "SkyReels-V2: Infinite-length Film Generative model",
+          "stars": 6827,
+          "language": "Python"
+        },
+        {
+          "name": "ahmedm0ssad/person-tracker-sort",
+          "url": "https://github.com/ahmedm0ssad/person-tracker-sort",
+          "description": "Real-time person tracking system using YOLOv12 + SORT, with sleek movement path visualization! 🎥✨",
+          "stars": 23,
+          "language": "Python"
+        },
+        {
+          "name": "roboflow/trackers",
+          "url": "https://github.com/roboflow/trackers",
+          "description": "Trackers gives you clean, modular re-implementations of leading multi-object tracking algorithms released under the permissive Apache 2.0 license. You combine them with any detection model you already use.",
+          "stars": 3358,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Prompt Optimization",
+      "description": "",
+      "count": 7,
+      "repositories": [
+        {
+          "name": "microsoft/PromptWizard",
+          "url": "https://github.com/microsoft/PromptWizard",
+          "description": "Task-Aware Agent-driven Prompt Optimization Framework",
+          "stars": 3841,
+          "language": "Python"
+        },
+        {
+          "name": "SylphAI-Inc/AdalFlow",
+          "url": "https://github.com/SylphAI-Inc/AdalFlow",
+          "description": "AdalFlow: The library to build & auto-optimize LLM applications.",
+          "stars": 4112,
+          "language": "Python"
+        },
+        {
+          "name": "character-ai/prompt-poet",
+          "url": "https://github.com/character-ai/prompt-poet",
+          "description": "Streamlines and simplifies prompt design for both developers and non-technical users with a low code approach.",
+          "stars": 1143,
+          "language": "Python"
+        },
+        {
+          "name": "microsoft/prompty",
+          "url": "https://github.com/microsoft/prompty",
+          "description": "Prompty makes it easy to create, manage, debug, and evaluate LLM prompts for your AI applications.  Prompty is an asset class and format for LLM prompts designed to enhance observability, understandability, and portability for developers. ",
+          "stars": 1200,
+          "language": "TypeScript"
+        },
+        {
+          "name": "dair-ai/Prompt-Engineering-Guide",
+          "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+          "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+          "stars": 73874,
+          "language": "MDX"
+        },
+        {
+          "name": "stanfordnlp/dspy",
+          "url": "https://github.com/stanfordnlp/dspy",
+          "description": "DSPy: The framework for programming—not prompting—language models",
+          "stars": 34016,
+          "language": "Python"
+        },
+        {
+          "name": "asgeirtj/system_prompts_leaks",
+          "url": "https://github.com/asgeirtj/system_prompts_leaks",
+          "description": "Extracted system prompts from ChatGPT (GPT-5.4, GPT-5.3, Codex), Claude (Opus 4.6, Sonnet 4.6, Claude Code), Gemini (3.1 Pro, 3 Flash, CLI), Grok (4.2, 4), Perplexity, and more. Updated regularly.",
+          "stars": 38990,
+          "language": null
+        }
+      ]
+    },
+    {
+      "name": "Testing frameworks",
+      "description": "",
+      "count": 2,
+      "repositories": [
+        {
+          "name": "locustio/locust",
+          "url": "https://github.com/locustio/locust",
+          "description": "Write scalable load tests in plain Python 🚗💨",
+          "stars": 27736,
+          "language": "Python"
+        },
+        {
+          "name": "stepci/stepci",
+          "url": "https://github.com/stepci/stepci",
+          "description": "Automated API Testing and Quality Assurance",
+          "stars": 1846,
+          "language": "TypeScript"
+        }
+      ]
+    },
+    {
+      "name": "LLM Observability",
+      "description": "",
+      "count": 3,
+      "repositories": [
+        {
+          "name": "langfuse/langfuse",
+          "url": "https://github.com/langfuse/langfuse",
+          "description": "🪢 Open source LLM engineering platform: LLM Observability, metrics, evals, prompt management, playground, datasets. Integrates with OpenTelemetry, Langchain, OpenAI SDK, LiteLLM, and more. 🍊YC W23 ",
+          "stars": 26164,
+          "language": "TypeScript"
+        },
+        {
+          "name": "traceloop/openllmetry",
+          "url": "https://github.com/traceloop/openllmetry",
+          "description": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
+          "stars": 7041,
+          "language": "Python"
+        },
+        {
+          "name": "AgentOps-AI/agentops",
+          "url": "https://github.com/AgentOps-AI/agentops",
+          "description": "Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks including CrewAI, Agno, OpenAI Agents SDK, Langchain, Autogen, AG2, and CamelAI",
+          "stars": 5497,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Diagrams and Architectures",
+      "description": "",
+      "count": 3,
+      "repositories": [
+        {
+          "name": "mingrammer/diagrams",
+          "url": "https://github.com/mingrammer/diagrams",
+          "description": ":art: Diagram as Code for prototyping cloud system architectures",
+          "stars": 42221,
+          "language": "Python"
+        },
+        {
+          "name": "ahmedkhaleel2004/gitdiagram",
+          "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+          "description": "Free, simple, fast interactive diagrams for any GitHub repository",
+          "stars": 15501,
+          "language": "TypeScript"
+        },
+        {
+          "name": "AykutSarac/jsoncrack.com",
+          "url": "https://github.com/AykutSarac/jsoncrack.com",
+          "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
+          "stars": 43912,
+          "language": "TypeScript"
+        }
+      ]
+    },
+    {
+      "name": "Nvidia",
+      "description": "",
+      "count": 4,
+      "repositories": [
+        {
+          "name": "NVIDIA/NeMo-Retriever",
+          "url": "https://github.com/NVIDIA/NeMo-Retriever",
+          "description": "NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever extraction uses specialized NVIDIA NIM microservices to find, contextualize, and extract text, tables, charts and images that you can use in downstream generative applications.",
+          "stars": 2913,
+          "language": "Python"
+        },
+        {
+          "name": "omidreza-amrollahi/nvidia-workshop-deploy-rag-to-production",
+          "url": "https://github.com/omidreza-amrollahi/nvidia-workshop-deploy-rag-to-production",
+          "description": "Nvidia GTC 2025 Paris Workshop ",
+          "stars": 1,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "NVIDIA/accelerated-computing-hub",
+          "url": "https://github.com/NVIDIA/accelerated-computing-hub",
+          "description": "NVIDIA curated collection of educational resources related to general purpose GPU programming.",
+          "stars": 1504,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "NVIDIA-AI-Blueprints/aiq",
+          "url": "https://github.com/NVIDIA-AI-Blueprints/aiq",
+          "description": "The AI-Q NVIDIA Blueprint is an open reference example for building intelligent AI agents that connect to your enterprise data, reason using state-of-the-art models, and deliver trusted business insights.",
+          "stars": 491,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Interview Assitants",
+      "description": "",
+      "count": 3,
+      "repositories": [
+        {
+          "name": "interview-copilot/Interview-Copilot",
+          "url": "https://github.com/interview-copilot/Interview-Copilot",
+          "description": "Utilizing GPT to assist interviewees, help answer questions and write code",
+          "stars": 139,
+          "language": "Vue"
+        },
+        {
+          "name": "leetcode-mafia/cheetah",
+          "url": "https://github.com/leetcode-mafia/cheetah",
+          "description": "Mac app for crushing tech interviews with AI",
+          "stars": 4264,
+          "language": "Swift"
+        },
+        {
+          "name": "SevaSk/ecoute",
+          "url": "https://github.com/SevaSk/ecoute",
+          "description": "Ecoute is a live transcription tool that provides real-time transcripts for both the user's microphone input (You) and the user's speakers output (Speaker) in a textbox.",
+          "stars": 6032,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Structured LLM Response",
+      "description": "",
+      "count": 2,
+      "repositories": [
+        {
+          "name": "dottxt-ai/outlines",
+          "url": "https://github.com/dottxt-ai/outlines",
+          "description": "Structured Outputs",
+          "stars": 13743,
+          "language": "Python"
+        },
+        {
+          "name": "microsoft/TypeChat",
+          "url": "https://github.com/microsoft/TypeChat",
+          "description": "TypeChat is a library that makes it easy to build natural language interfaces using types.",
+          "stars": 8650,
+          "language": "TypeScript"
+        }
+      ]
+    },
+    {
+      "name": "Framework Boilerplates",
+      "description": "contains boilerplate repos on how to start working with a framework",
+      "count": 1,
+      "repositories": [
+        {
+          "name": "astral-sh/uv-fastapi-example",
+          "url": "https://github.com/astral-sh/uv-fastapi-example",
+          "description": "",
+          "stars": 170,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "AI Wearables",
+      "description": "",
+      "count": 1,
+      "repositories": [
+        {
+          "name": "BasedHardware/omi",
+          "url": "https://github.com/BasedHardware/omi",
+          "description": "AI that sees your screen, listens to your conversations and tells you what to do",
+          "stars": 12246,
+          "language": "Dart"
+        }
+      ]
+    },
+    {
+      "name": "AI Search Engines",
+      "description": "",
+      "count": 1,
+      "repositories": [
+        {
+          "name": "zaidmukaddam/scira",
+          "url": "https://github.com/zaidmukaddam/scira",
+          "description": "Scira (Formerly MiniPerplx) is a minimalistic AI-powered search engine that helps you find information on the internet and cites it too. Powered by Vercel AI SDK!",
+          "stars": 11621,
+          "language": "TypeScript"
+        }
+      ]
+    },
+    {
+      "name": "AutoML",
+      "description": "",
+      "count": 1,
+      "repositories": [
+        {
+          "name": "shankarpandala/lazypredict",
+          "url": "https://github.com/shankarpandala/lazypredict",
+          "description": "Lazy Predict help build a lot of basic models without much code and helps understand which models works better without any parameter tuning",
+          "stars": 3316,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "NILM",
+      "description": "Non-Intrusive Load Monitoring",
+      "count": 25,
+      "repositories": [
+        {
+          "name": "goruck/nilm",
+          "url": "https://github.com/goruck/nilm",
+          "description": "Energy Management Using Real-Time Non-Intrusive Load Monitoring",
+          "stars": 95,
+          "language": "Python"
+        },
+        {
+          "name": "klemenjak/nilm-papers-with-code",
+          "url": "https://github.com/klemenjak/nilm-papers-with-code",
+          "description": "An archive for NILM papers with source code and other supplemental material",
+          "stars": 142,
+          "language": null
+        },
+        {
+          "name": "zhgqcn/awesome-NILM-with-code",
+          "url": "https://github.com/zhgqcn/awesome-NILM-with-code",
+          "description": "A repository of awesome Non-Intrusive Load Monitoring(NILM) with code.",
+          "stars": 138,
+          "language": null
+        },
+        {
+          "name": "inesylla/energy-disaggregation-DL",
+          "url": "https://github.com/inesylla/energy-disaggregation-DL",
+          "description": "",
+          "stars": 61,
+          "language": "Python"
+        },
+        {
+          "name": "nilmtk/nilmtk",
+          "url": "https://github.com/nilmtk/nilmtk",
+          "description": "Non-Intrusive Load Monitoring Toolkit (nilmtk)",
+          "stars": 930,
+          "language": "Python"
+        },
+        {
+          "name": "nilmtk/nilm_metadata",
+          "url": "https://github.com/nilmtk/nilm_metadata",
+          "description": "A schema for modelling meters, measurements, appliances, buildings etc",
+          "stars": 53,
+          "language": "Python"
+        },
+        {
+          "name": "nilmtk/nilmtk-contrib",
+          "url": "https://github.com/nilmtk/nilmtk-contrib",
+          "description": "",
+          "stars": 137,
+          "language": "Python"
+        },
+        {
+          "name": "Yueeeeeeee/BERT4NILM",
+          "url": "https://github.com/Yueeeeeeee/BERT4NILM",
+          "description": "[NILM@SenSys 2020] PyTorch Implementation of BERT4NILM: A Bidirectional Transformer Model for Non-Intrusive Load Monitoring",
+          "stars": 81,
+          "language": "Python"
+        },
+        {
+          "name": "DLZRMR/seq2subseq",
+          "url": "https://github.com/DLZRMR/seq2subseq",
+          "description": "Seq2subseq method for NILM",
+          "stars": 44,
+          "language": "Python"
+        },
+        {
+          "name": "Virtsionis/torch-nilm",
+          "url": "https://github.com/Virtsionis/torch-nilm",
+          "description": "",
+          "stars": 43,
+          "language": "Python"
+        },
+        {
+          "name": "Datalab-AUTH/Heart-Synd",
+          "url": "https://github.com/Datalab-AUTH/Heart-Synd",
+          "description": "Heart-SynD is an alternated version of SynD, a framework for synthetic data generation for Non Intrusive Load Monitoring applications.",
+          "stars": 3,
+          "language": "Python"
+        },
+        {
+          "name": "BHafsa/deep-nilmtk-v1",
+          "url": "https://github.com/BHafsa/deep-nilmtk-v1",
+          "description": "Deep-NILMtk is an open source package designed specifically for deep models applied to solve NILM. It implements the general NILM pipeline independently of the deep learning backend. In its current version the toolkit considers two of the most popular deep learning pipelines. The training and testing phases are fully compatible with NILMtk. Several",
+          "stars": 35,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "BHafsa/nilm-dashboard",
+          "url": "https://github.com/BHafsa/nilm-dashboard",
+          "description": "",
+          "stars": 1,
+          "language": "CSS"
+        },
+        {
+          "name": "BHafsa/DNN-NILM-template",
+          "url": "https://github.com/BHafsa/DNN-NILM-template",
+          "description": "The current repository offer a ready to use project for easy design of experiments based on ",
+          "stars": 2,
+          "language": "Python"
+        },
+        {
+          "name": "BHafsa/nilmtk",
+          "url": "https://github.com/BHafsa/nilmtk",
+          "description": "Non-Intrusive Load Monitoring Toolkit (nilmtk)",
+          "stars": 1,
+          "language": "Python"
+        },
+        {
+          "name": "pascme05/BaseNILM",
+          "url": "https://github.com/pascme05/BaseNILM",
+          "description": "BaseNILM is a tool for solving the energy dissagregation problem. It aims to give a baseline systems for both new and experience researchers within the area of energy disaggregation and Non-Intrusive Load Monitoring.",
+          "stars": 30,
+          "language": "Python"
+        },
+        {
+          "name": "BHafsa/FL-NILM",
+          "url": "https://github.com/BHafsa/FL-NILM",
+          "description": "The current notebook implements a simple disaggregator for deep-nilmtk models  compatible with NILMtk. ",
+          "stars": 11,
+          "language": "Python"
+        },
+        {
+          "name": "MingjunZhong/seq2point-nilm",
+          "url": "https://github.com/MingjunZhong/seq2point-nilm",
+          "description": "Sequence-to-point learning for non-intrusive load monitoring",
+          "stars": 115,
+          "language": "Python"
+        },
+        {
+          "name": "JackKelly/neuralnilm",
+          "url": "https://github.com/JackKelly/neuralnilm",
+          "description": "Deep Neural Networks Applied to Energy Disaggregation",
+          "stars": 159,
+          "language": "Python"
+        },
+        {
+          "name": "ch-shin/awesome-nilm",
+          "url": "https://github.com/ch-shin/awesome-nilm",
+          "description": "A curated resources of awesome NILM resources",
+          "stars": 216,
+          "language": null
+        },
+        {
+          "name": "konmaz/CleanEmonApp",
+          "url": "https://github.com/konmaz/CleanEmonApp",
+          "description": "Intuitive PWA (app) that enables seamless visualization of energy consumption data from the CleanEmon ecosystem",
+          "stars": 1,
+          "language": "JavaScript"
+        },
+        {
+          "name": "electricitymaps/electricitymaps-contrib",
+          "url": "https://github.com/electricitymaps/electricitymaps-contrib",
+          "description": "The open source repository for Electricity Maps data parsers that powers the world's most comprehensive electricity data platform",
+          "stars": 3981,
+          "language": "Python"
+        },
+        {
+          "name": "mahnoor-shahid/seq2point",
+          "url": "https://github.com/mahnoor-shahid/seq2point",
+          "description": "Easy to implement and customize an end-to-end machine learning pipeline for training the archiecture of seq2point model for energy disaggregation. Run experiments and analyze training procedures or models with ease.",
+          "stars": 12,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "mahnoor-shahid/nilm_analyzer_tutorials",
+          "url": "https://github.com/mahnoor-shahid/nilm_analyzer_tutorials",
+          "description": "This repository is more like a user guide that uses nilm-analyzer python package and demonstrates how it can be accessed and how it can be utilized with its provided funtionalities.",
+          "stars": 5,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "MingjunZhong/transferNILM",
+          "url": "https://github.com/MingjunZhong/transferNILM",
+          "description": "Transfer Learning for Non-Intrusive Load Monitoring",
+          "stars": 131,
+          "language": "Python"
+        }
+      ]
+    }
+  ]
+}
