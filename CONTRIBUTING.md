@@ -32,12 +32,21 @@ Open an issue — the freshness dot will catch it on the next refresh, but a hea
 ## What's in this repo
 
 ```
-README.md           - the rendered list
-data/stars.json     - source of truth: my starred repos with metadata
-data/taxonomy.json  - categorization assignments (one entry per repo)
-.github/            - issue templates
-LICENSE             - MIT
+README.md                  - root index: hero + links to each group folder
+stack/README.md            - 🏗 The Stack: building blocks
+interface/README.md        - 🎨 Interface: chat UIs, voice, components
+build-quality/README.md    - 🛠 Eval, observability, prompt engineering
+specialized-agents/README.md - 🤖 Coding, browser, research agents
+learn/README.md            - 📚 Tutorials + reference architectures
+adjacent/README.md         - 🔬 Classical NLP, CV, time series, AutoML
+fullstack/README.md        - 🚀 Runnable end-to-end LLM apps
+data/stars.json            - source of truth: my starred repos with metadata
+data/taxonomy.json         - categorization assignments (one entry per repo)
+.github/                   - issue templates
+LICENSE                    - MIT
 ```
+
+The folder structure mirrors the top-level `groups` in the build pipeline's taxonomy. Per-group READMEs are regenerated from `data/taxonomy.json` whenever I refresh — don't edit them directly.
 
 ## License
 
