@@ -2,7 +2,7 @@
 
 > Hand-curated reference of GitHub repos for engineers building LLM apps. Organized by where each tool sits in your stack — pick a layer, find the picks, ship.
 
-**427 curated repos · 30 categories · last refreshed 2026-04-27**
+**455 curated repos · 30 categories · last refreshed 2026-04-27**
 
 Every entry has a hand-written summary written from the actual README (not the GitHub About blurb), a freshness signal (🟢/🟡/🔴), and the most-used picks call out who they're for. The taxonomy is built around the layers of an LLM application — models, frameworks, agents, memory, retrieval, eval, observability — not around how things sound on a launch tweet.
 
@@ -12,11 +12,11 @@ Every entry has a hand-written summary written from the actual README (not the G
 
 | Group | Focus | Repos |
 |-------|-------|------:|
-| [🏗 The Stack](./stack) | The building blocks of an LLM app. Pick one from each row as you compose your stack. | 108 |
-| [🎨 Interface](./interface) | How users (or other agents) talk to your LLM app. | 21 |
+| [🏗 The Stack](./stack) | The building blocks of an LLM app. Pick one from each row as you compose your stack. | 123 |
+| [🎨 Interface](./interface) | How users (or other agents) talk to your LLM app. | 22 |
 | [🛠 Build Quality](./build-quality) | Tools you reach for after the prototype works but before you trust it in production. | 41 |
-| [🤖 Specialized Agents](./specialized-agents) | Pre-built agents for common high-value tasks. Use as products or read the source as reference architectures. | 73 |
-| [📚 Learn From Examples](./learn) | Repos where the value is in reading the source, not running the binary. | 98 |
+| [🤖 Specialized Agents](./specialized-agents) | Pre-built agents for common high-value tasks. Use as products or read the source as reference architectures. | 82 |
+| [📚 Learn From Examples](./learn) | Repos where the value is in reading the source, not running the binary. | 101 |
 | [🔬 Adjacent Domains](./adjacent) | Not strictly LLM tooling, but useful when your AI app reaches into these areas. | 51 |
 | [🚀 Full-Stack Apps](./fullstack) | Complete, runnable LLM apps — clone, configure, ship. | 35 |
 

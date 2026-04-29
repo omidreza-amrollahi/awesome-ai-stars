@@ -4,16 +4,16 @@
 
 > Repos where the value is in reading the source, not running the binary.
 
-**98 repos across 4 categories**
+**101 repos across 4 categories**
 
 ---
 
 ## 📑 In this group
 
-- [Tutorials & Courses](#tutorials-courses) (53)
-- [Reference Architectures](#reference-architectures) (18)
+- [Tutorials & Courses](#tutorials-courses) (54)
+- [Reference Architectures](#reference-architectures) (19)
 - [Diagrams & Architectures](#diagrams-architectures) (2)
-- [Enterprise & Cloud References](#enterprise-cloud-references) (25)
+- [Enterprise & Cloud References](#enterprise-cloud-references) (26)
 
 ---
 
@@ -72,7 +72,7 @@ Hands-on courses and walkthroughs.
 🔗 [www.techinterviewhandbook.org](https://www.techinterviewhandbook.org)
 
 <details>
-<summary>Show 48 more</summary>
+<summary>Show 49 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
@@ -89,6 +89,7 @@ Hands-on courses and walkthroughs.
 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 59.8k | Jupyter Notebook | Microsoft's 12-lesson Jupyter notebook course on building AI agents, covering Semantic Kernel, AutoGen, agentic RAG, and related patterns. Translated into 50+ languages. |
 | [charlax/professional-programming](https://github.com/charlax/professional-programming) | 50.8k | Python | Categorized collection of articles, books, and talks for working software engineers — career growth, code review, design, debugging, databases, architecture. Includes a small 'agentic coding' section but is broadly profession-focused. |
 | [GokuMohandas/Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) | 47.4k | Jupyter Notebook | End-to-end course that walks through designing, developing, deploying, and iterating on a production ML application with software-engineering best practices, MLOps tooling, and CI/CD. Heavily classical-ML, partnered with Anyscale. |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 41.8k | Python | A curated awesome-list of skills, hooks, slash-commands, agent orchestrators, applications, and plugins for Claude Code. The README is mid-reorganization but the repo is widely used as the canonical pointer to community Claude Code resources. |
 | [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook) | 41.1k | Jupyter Notebook | Curated index of data engineering resources — books, communities, bootcamp materials, vendor lists, and project ideas. The handbook for breaking into data engineering rather than LLM-specific content. |
 | [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | 34.1k | Jupyter Notebook | 93+ project-based tutorials grouped by difficulty, covering OCR with Llama, local ChatGPT clones, RAG, agents, MCP, and fine-tuning. Companion to the 'Daily Dose of DS' newsletter. |
 | [GorvGoyl/Clone-Wars](https://github.com/GorvGoyl/Clone-Wars) | 34.1k | — | Index of 100+ open-source clones and alternatives of popular consumer apps (Airbnb, Instagram, Netflix, Spotify) with links to source, tech stack, and tutorials. Reference list, not LLM-related. |
@@ -176,11 +177,12 @@ Working end-to-end implementations you can adapt.
 `library` `early` `actively-maintained`
 
 <details>
-<summary>Show 13 more</summary>
+<summary>Show 14 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
 | [developersdigest/llm-answer-engine](https://github.com/developersdigest/llm-answer-engine) | 5.0k | TypeScript | A reference Next.js implementation of a Perplexity-style answer engine that combines Groq + Mixtral, LangChain.js, Brave Search, and Serper to return cited answers with images, videos, and follow-up questions. Designed to be forked as a starting point. |
+| [PurpleAILAB/Decepticon](https://github.com/PurpleAILAB/Decepticon) | 3.2k | Python | An autonomous red-team agent built on LangChain/LangGraph that generates an engagement package (RoE, ConOps, deconfliction plan, OPPLAN) and then executes real kill chains — recon, exploitation, privilege escalation, lateral movement, C2 — inside an isolated Kali sandbox using persistent tmux sessions. |
 | [NirDiamant/Controllable-RAG-Agent](https://github.com/NirDiamant/Controllable-RAG-Agent) | 1.6k | Jupyter Notebook | Tutorial implementation of a deterministic-graph RAG agent that decomposes complex questions, anonymizes entities, plans sub-tasks, retrieves quotes, and uses Ragas for evaluation. |
 | [lucidrains/video-diffusion-pytorch](https://github.com/lucidrains/video-diffusion-pytorch) | 1.4k | Python | PyTorch implementation of Jonathan Ho's Video Diffusion Models paper, with a space-time factored U-Net for text-to-video generation and a Trainer class for training on folders of GIFs. Useful as a readable reference for video DDPM architectures. |
 | [transitive-bullshit/yt-semantic-search](https://github.com/transitive-bullshit/yt-semantic-search) | 537 | TypeScript | A reference Next.js app for OpenAI-powered semantic search over a YouTube playlist, built around the All-In Podcast and using Pinecone for vector storage. Useful as a small end-to-end RAG-over-transcripts example. |
@@ -224,6 +226,16 @@ Visual references for system design.
 
 Vendor-published reference implementations (Azure, Nvidia, etc.) — useful even if you don't use the vendor.
 
+#### [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw)
+
+⭐ 19.9k · 🔷 TypeScript · 📜 Apache-2.0 · 🟢 Active
+
+> An NVIDIA reference stack that runs OpenClaw inside the NVIDIA OpenShell sandbox runtime with managed inference, hardened blueprints, state management, and channel messaging. Alpha software intended as a hardened deployment template, not a production product.
+
+`framework` `actively-maintained` `early`
+
+🔗 [docs.nvidia.com](https://docs.nvidia.com/nemoclaw/latest/)
+
 #### [Azure-Samples/azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo)
 
 ⭐ 7.6k · 🐍 Python · 📜 MIT · 🟢 Active
@@ -266,21 +278,12 @@ Vendor-published reference implementations (Azure, Nvidia, etc.) — useful even
 
 🔗 [docs.microsoft.com](https://docs.microsoft.com/azure/machine-learning/service/)
 
-#### [Azure-Samples/graphrag-accelerator](https://github.com/Azure-Samples/graphrag-accelerator)
-
-⭐ 2.4k · 🐍 Python · 📜 MIT · 🔴 Archived
-
-> An Azure deployment template that wraps Microsoft's graphrag library as a hosted API for indexing and querying knowledge-graph-augmented RAG. Repository is no longer maintained — development has moved to the upstream graphrag library.
-
-`demo` `archived`
-
-🔗 [github.com](https://github.com/microsoft/graphrag)
-
 <details>
-<summary>Show 20 more</summary>
+<summary>Show 21 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
+| [Azure-Samples/graphrag-accelerator](https://github.com/Azure-Samples/graphrag-accelerator) | 2.4k | Python | An Azure deployment template that wraps Microsoft's graphrag library as a hosted API for indexing and querying knowledge-graph-augmented RAG. Repository is no longer maintained — development has moved to the upstream graphrag library. |
 | [Azure/azureml-examples](https://github.com/Azure/azureml-examples) | 2.0k | Jupyter Notebook | The official, community-driven Azure Machine Learning v2 examples — Python, .NET, and TypeScript SDK samples plus CLI examples, all CI-tested with GitHub Actions. The successor to the deprecated MachineLearningNotebooks repo. |
 | [microsoft/sample-app-aoai-chatGPT](https://github.com/microsoft/sample-app-aoai-chatGPT) | 1.9k | Python | A simple chat web app sample showing how to integrate Azure OpenAI with Azure OpenAI On Your Data, supporting Azure AI Search, Cosmos DB Mongo vCore, Elasticsearch, Pinecone, and other backends. Deployable to Azure App Service via AZD or one-click button. |
 | [NVIDIA/accelerated-computing-hub](https://github.com/NVIDIA/accelerated-computing-hub) | 1.5k | Jupyter Notebook | NVIDIA-curated collection of GPU-computing tutorials and syllabi (CUDA C++, CUDA Tile, Standard Parallelism, Accelerated Python, nvmath-python, CuPy/cuDF/CCCL) deployable to NVIDIA Brev or Google Colab via Docker Compose. |

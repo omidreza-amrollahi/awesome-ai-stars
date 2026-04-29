@@ -4,20 +4,20 @@
 
 > The building blocks of an LLM app. Pick one from each row as you compose your stack.
 
-**108 repos across 8 categories**
+**123 repos across 8 categories**
 
 ---
 
 ## 📑 In this group
 
 - [Models & Inference](#models-inference) (9)
-- [Orchestration Frameworks](#orchestration-frameworks) (9)
-- [Agent Frameworks](#agent-frameworks) (26)
-- [Memory & State](#memory-state) (4)
-- [Tool Use & MCP](#tool-use-mcp) (9)
-- [Vector DBs & Retrieval](#vector-dbs-retrieval) (9)
-- [Document Processing](#document-processing) (24)
-- [Data Connectors](#data-connectors) (18)
+- [Orchestration Frameworks](#orchestration-frameworks) (11)
+- [Agent Frameworks](#agent-frameworks) (34)
+- [Memory & State](#memory-state) (5)
+- [Tool Use & MCP](#tool-use-mcp) (10)
+- [Vector DBs & Retrieval](#vector-dbs-retrieval) (10)
+- [Document Processing](#document-processing) (25)
+- [Data Connectors](#data-connectors) (19)
 
 ---
 
@@ -135,22 +135,26 @@ Glue between your prompts, models, tools, and data. The 'web framework' layer of
 
 🔗 [haystack.deepset.ai](https://haystack.deepset.ai)
 
-#### [microsoft/promptflow](https://github.com/microsoft/promptflow)
+#### [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect)
 
-⭐ 11.1k · 🐍 Python · 📜 MIT · 🟢 Active
+⭐ 22.3k · 🐍 Python · 📜 Apache-2.0 · 🟢 Active
 
-> Microsoft's suite of dev tools for building LLM apps as DAG-style 'flows', covering prototyping, testing, batch evaluation, and deployment with VS Code and Azure integration. Comes with a CLI, Python SDK, and visual editor.
+> A Python workflow orchestration framework for building data and ML pipelines, with scheduling, caching, retries, and event-based automations exposed via flow/task decorators. Pairs a self-hostable server and UI with a managed Cloud option.
 
-`framework` `actively-maintained`
+**Use if:** You need to schedule, retry, and observe long-running Python jobs (including agent or ML workflows) and want a mature orchestrator rather than rolling your own.
 
-🔗 [microsoft.github.io](https://microsoft.github.io/promptflow/)
+`framework` `actively-maintained` `production-ready`
+
+🔗 [prefect.io](https://prefect.io)
 
 <details>
-<summary>Show 4 more</summary>
+<summary>Show 6 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
+| [microsoft/promptflow](https://github.com/microsoft/promptflow) | 11.1k | Python | Microsoft's suite of dev tools for building LLM apps as DAG-style 'flows', covering prototyping, testing, batch evaluation, and deployment with VS Code and Azure integration. Comes with a CLI, Python SDK, and visual editor. |
 | [SciPhi-AI/R2R](https://github.com/SciPhi-AI/R2R) | 7.8k | Python | A production-oriented RAG/retrieval system exposing agentic retrieval-augmented generation behind a RESTful API, with multimodal ingestion, hybrid search, knowledge graphs, and user/auth management. Self-hostable or used via SciPhi's hosted version. |
+| [flyteorg/flyte](https://github.com/flyteorg/flyte) | 7.0k | Go | A Kubernetes-native orchestrator for ML pipelines, models, and agents written in pure Python, currently transitioning to Flyte 2 with a Devbox local experience. The open-source v2 backend is in progress; production users typically run Union.ai's managed backend. |
 | [run-llama/rags](https://github.com/run-llama/rags) | 6.5k | Python | A Streamlit app from LlamaIndex that lets you describe a RAG task in natural language, configure retrieval parameters in a UI, and then chat with the resulting agent over your data. GPTs-style builder for RAG pipelines. |
 | [truefoundry/cognita](https://github.com/truefoundry/cognita) | 4.4k | Python | TrueFoundry's modular RAG framework on top of LangChain/LlamaIndex aimed at moving prototypes into production with a no-code UI, Postgres metadata store, and incremental indexing. No longer maintained. |
 | [SylphAI-Inc/AdalFlow](https://github.com/SylphAI-Inc/AdalFlow) | 4.1k | Python | PyTorch-style library for building and auto-optimizing LLM workflows (chatbots, RAG, agents) with model-agnostic building blocks, an open-source agents SDK, human-in-the-loop and tracing, and zero-shot/few-shot prompt optimization based on the LLM-AutoDiff research. |
@@ -197,6 +201,18 @@ Multi-step, tool-using agents — from simple ReAct loops to multi-agent crews. 
 
 🔗 [www.langflow.org](http://www.langflow.org)
 
+#### [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+⭐ 119.7k · 🐍 Python · 📜 MIT · 🟢 Active
+
+> A self-improving personal agent from Nous Research that creates skills from experience, persists knowledge, searches its own past conversations, and runs cross-platform (Linux/macOS/WSL/Termux) with pluggable model providers. Reachable from Telegram, Discord, Slack, WhatsApp, Signal, and email via a gateway, not just the terminal.
+
+**Use if:** You want an always-on personal agent you can reach from any messaging app and that learns about you across sessions.
+
+`framework` `cli` `actively-maintained` `production-ready`
+
+🔗 [hermes-agent.nousresearch.com](https://hermes-agent.nousresearch.com)
+
 #### [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT)
 
 ⭐ 67.5k · 🐍 Python · 📜 MIT · 🟡 Quiet
@@ -207,21 +223,13 @@ Multi-step, tool-using agents — from simple ReAct loops to multi-agent crews. 
 
 🔗 [atoms.dev](https://atoms.dev/)
 
-#### [microsoft/autogen](https://github.com/microsoft/autogen)
-
-⭐ 57.5k · 🐍 Python · 📜 CC-BY-4.0 · 🟢 Active
-
-> Microsoft's multi-agent programming framework with an AssistantAgent abstraction, MCP support, and AutoGen Studio for no-code prototyping. Now in maintenance mode; new development has moved to Microsoft Agent Framework.
-
-`framework` `archived`
-
-🔗 [microsoft.github.io](https://microsoft.github.io/autogen/)
-
 <details>
-<summary>Show 21 more</summary>
+<summary>Show 29 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 60.4k | TypeScript | A Node.js server and React UI that orchestrates many heterogeneous agents (Claude Code, Codex, Cursor, OpenClaw) into an org chart with goals, budgets, governance, and audit trails. Positions itself as 'the company' to OpenClaw's 'employee'. |
+| [microsoft/autogen](https://github.com/microsoft/autogen) | 57.5k | Python | Microsoft's multi-agent programming framework with an AssistantAgent abstraction, MCP support, and AutoGen Studio for no-code prototyping. Now in maintenance mode; new development has moved to Microsoft Agent Framework. |
 | [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus) | 55.9k | Python | An open implementation of the Manus general-purpose agent built by the MetaGPT team — a simple Python ReAct-style agent runnable from one command, with optional MCP tooling and an experimental multi-agent flow including a DataAnalysis agent. |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 50.1k | Python | A lean Python framework for building role-based multi-agent systems independent of LangChain, with two complementary primitives: collaborative 'Crews' for autonomous teams and event-driven 'Flows' for production multi-agent orchestration. Widely used for agentic workflow prototypes. |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 39.7k | Python | Framework + runtime + control-plane stack for agentic software: build agents/teams/workflows, serve them as a stateless FastAPI backend, and manage them in production via the AgentOS UI. Emphasizes streaming, approval workflows, and built-in guardrails/evals. |
@@ -233,15 +241,21 @@ Multi-step, tool-using agents — from simple ReAct loops to multi-agent crews. 
 | [elizaOS/eliza](https://github.com/elizaOS/eliza) | 18.3k | TypeScript | TypeScript framework for building autonomous agents with connectors for Discord/Telegram/Farcaster, model-agnostic LLM support, RAG, and a plugin ecosystem aimed at chatbots and crypto NPCs. |
 | [emcie-co/parlant](https://github.com/emcie-co/parlant) | 18k | Python | Conversational-agent harness aimed at customer-facing B2C/B2B use cases that need consistent, on-brand, compliant behavior. Uses 'context engineering' to narrow the prompt to only what's relevant per turn rather than relying on giant system prompts or fragile routed graphs. |
 | [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | 17.3k | Python | General-purpose personal agent framework with persistent memory, code execution in Linux, multi-agent cooperation, and a Skills system compatible with the Claude Code/Codex SKILL.md standard. |
+| [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) | 17.1k | Rust | An open-source 'Agent OS' written in Rust that compiles to a single ~32MB binary and ships seven pre-built autonomous 'Hands' (Clip, Lead, Collector, Predictor, etc.) which run on schedules to do things like build knowledge graphs, generate leads, or cut YouTube shorts without prompting. |
+| [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) | 17.1k | Python | A trainer that wraps existing agents (LangChain, OpenAI Agent SDK, AutoGen, CrewAI, Microsoft Agent Framework, or raw Python) and optimizes them with reinforcement learning, prompt optimization, or supervised fine-tuning with near-zero code changes. Supports selectively training individual agents inside a multi-agent system. |
 | [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 16.7k | Python | Type-safe Python agent framework from the Pydantic team, model-agnostic across nearly every provider, with first-class evals, Logfire/OTel observability, and composable 'capabilities' that bundle tools/hooks/instructions. Agents can also be defined entirely in YAML/JSON. |
 | [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | 16.2k | Python | Alibaba's official agent framework built around Qwen models, with function calling, MCP support, code interpreter, RAG, and a Chrome extension. Backs the Qwen Chat web product. |
+| [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 16.1k | Python | A self-hostable personal AI assistant (formerly CoPaw) built on AgentScope, with built-in skills for scheduling, document processing and news digests, multi-agent collaboration, tool/file guards, and connectors for DingTalk, Feishu, WeChat, Discord, and Telegram. Memory and personalization stay on your machine. |
 | [HKUDS/AutoAgent](https://github.com/HKUDS/AutoAgent) | 9.2k | Python | Zero-code agent framework from HKU that lets you create and orchestrate single agents or multi-agent workflows through natural-language dialogue, including a built-in Deep Research mode pitched as an open alternative to OpenAI's Deep Research subscription. |
 | [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) | 8.3k | Python | Composable Python framework for building agents on top of MCP that implements the workflow patterns from Anthropic's Building Effective Agents (router, parallel, evaluator-optimizer, etc.) and can run durably on Temporal for pause/resume/recovery. |
 | [langchain-ai/opengpts](https://github.com/langchain-ai/opengpts) | 6.8k | Rich Text Format | An archived LangChain reference implementation of a self-hosted alternative to OpenAI's GPTs and Assistants API, built on LangGraph with configurable LLMs, prompts, tools, and vector stores. Useful as a worked example of LangGraph-based assistants. |
 | [sentient-agi/ROMA](https://github.com/sentient-agi/ROMA) | 5.0k | Python | A meta-agent framework that recursively decomposes tasks into a tree of subtasks via a plan-execute loop with four building blocks (Atomizer, Planner, Executor, Aggregator) plus an optional Verifier. Designed for parallel multi-agent solving with explicit dependency tracking. |
 | [Doriandarko/maestro](https://github.com/Doriandarko/maestro) | 4.3k | Python | Script-style framework where Claude (or any LiteLLM-supported model) acts as an orchestrator that breaks an objective into sub-tasks, executes them via sub-agents, and refines the output. |
+| [Agent-Field/agentfield](https://github.com/Agent-Field/agentfield) | 1.5k | Go | An open-source control plane that exposes agent functions as REST endpoints with built-in routing, async execution, human-in-the-loop pauses, cryptographic identity per agent, and immutable audit logs. SDKs in Python, Go, and TypeScript. |
+| [langchain-ai/openwork](https://github.com/langchain-ai/openwork) | 1.4k | TypeScript | A desktop interface for deepagentsjs — an opinionated harness for building deep agents with filesystem access, planning, and subagent delegation. Ships with provider support for Anthropic, OpenAI, and Google models. |
 | [blorm-network/ZerePy](https://github.com/blorm-network/ZerePy) | 578 | Python | Open-source Python framework for deploying X (Twitter)/Farcaster agents with onchain integrations (Solana, Ethereum, GOAT, Monad) and support for OpenAI, Anthropic, Ollama, and XAI. |
 | [gensx-inc/gensx](https://github.com/gensx-inc/gensx) | 527 | TypeScript | TypeScript framework for LLM workflows that uses pure function components (think React-style composition) instead of graph DSLs, with one-click deploy to a hosted runtime, blob/SQL/vector storage, and automatic tracing. Repo is now archived. |
+| [open-gitagent/gitagent](https://github.com/open-gitagent/gitagent) | 308 | TypeScript | A framework where the agent itself is a git repository — agent.yaml, SOUL.md, RULES.md, memory/, tools/, skills/, hooks/ are all version-controlled files you can fork, branch, and diff. Provides an in-process SDK (no subprocess) mirroring the Claude Agent SDK shape. |
 | [cohere-ai/sandbox-conversant-lib](https://github.com/cohere-ai/sandbox-conversant-lib) | 175 | Python | An archived experimental Python framework from Cohere for building customizable conversational AI personas on top of Cohere's generation API, with chat-history management baked in. Marked by maintainers as a sandbox project frozen in 2023. |
 
 </details>
@@ -259,6 +273,18 @@ Long-term memory, conversation history, and stateful context for agents.
 `library` `hosted-service` `production-ready` `actively-maintained`
 
 🔗 [mem0.ai](https://mem0.ai)
+
+#### [MemPalace/mempalace](https://github.com/MemPalace/mempalace)
+
+⭐ 50.3k · 🐍 Python · 📜 MIT · 🟢 Active
+
+> A local-first AI memory system that stores conversation history verbatim (no summarization) and indexes it as wings/rooms/drawers for scoped semantic search; reports 96.6% raw R@5 on LongMemEval with no LLM, no API key. ChromaDB by default with a pluggable backend interface.
+
+**Use if:** You want a benchmarked memory layer for an agent and care about keeping the data on your own machine.
+
+`library` `actively-maintained` `production-ready`
+
+🔗 [mempalaceofficial.com](http://mempalaceofficial.com/)
 
 #### [getzep/graphiti](https://github.com/getzep/graphiti)
 
@@ -334,21 +360,22 @@ Model Context Protocol servers, tool libraries, and function-calling helpers.
 
 🔗 [mcp-toolbox.dev](https://mcp-toolbox.dev/documentation/introduction/)
 
-#### [ShishirPatil/gorilla](https://github.com/ShishirPatil/gorilla)
+#### [andrewyng/context-hub](https://github.com/andrewyng/context-hub)
 
-⭐ 12.8k · 🐍 Python · 📜 Apache-2.0 · 🟢 Active
+⭐ 13.1k · 🟨 JavaScript · 📜 MIT · 🟢 Active
 
-> Berkeley's research project for training and evaluating LLMs that reliably emit correct API/function calls, plus the Berkeley Function Calling Leaderboard and tool-use benchmarks. Includes models, datasets, and eval harness.
+> A CLI ('chub') that gives coding agents curated, versioned API/SDK docs as markdown, with per-agent annotations that persist across sessions and an upvote/downvote channel back to doc authors. The docs themselves live in this repo so you can audit and contribute to what your agent reads.
 
-`framework` `actively-maintained`
+**Use if:** Your coding agent keeps hallucinating SDK signatures and you want it to read maintained reference docs instead.
 
-🔗 [gorilla.cs.berkeley.edu](https://gorilla.cs.berkeley.edu/)
+`cli` `library` `actively-maintained`
 
 <details>
-<summary>Show 4 more</summary>
+<summary>Show 5 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
+| [ShishirPatil/gorilla](https://github.com/ShishirPatil/gorilla) | 12.8k | Python | Berkeley's research project for training and evaluating LLMs that reliably emit correct API/function calls, plus the Berkeley Function Calling Leaderboard and tool-use benchmarks. Includes models, datasets, and eval harness. |
 | [nlweb-ai/NLWeb](https://github.com/nlweb-ai/NLWeb) | 6.2k | Python | A protocol and reference implementation for adding natural-language conversational endpoints to websites that natively act as MCP servers — leveraging Schema.org markup so the same APIs serve humans and agents. Supports Qdrant, Snowflake, Milvus, Azure AI Search, Elasticsearch, Postgres, and Cloudflare AutoRAG. |
 | [aipotheosis-labs/aci](https://github.com/aipotheosis-labs/aci) | 4.8k | Python | Open-source tool-calling platform that exposes 600+ third-party integrations (Google Calendar, Slack, Vercel, Supabase, Cloudflare, etc.) to agents via either direct function calls or a unified MCP server, with built-in multi-tenant OAuth and natural-language permission boundaries. |
 | [google/mcp](https://github.com/google/mcp) | 4.0k | — | Index repo listing Google's official MCP servers (BigQuery, Cloud SQL, AlloyDB, Spanner, Firestore, GKE, Cloud Run, Workspace, Maps, etc.) with deployment guidance and examples for running them on Google Cloud. |
@@ -392,6 +419,18 @@ Stores and retrievers for RAG. Embeddings, hybrid search, re-ranking.
 
 🔗 [microsoft.github.io](https://microsoft.github.io/graphrag/)
 
+#### [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb)
+
+⭐ 32k · 🦀 Rust · 🟢 Active
+
+> A multi-model database in Rust that combines document, graph, relational, time-series, geospatial and key-value with full-text, vector, and hybrid search via SurrealQL. Runs embedded, in-browser via WebAssembly, or as a distributed cluster, and exposes auth/permissions so it can double as a backend-as-a-service.
+
+**Use if:** You want one database for an AI app's vectors, graph relationships, and operational data instead of stitching three together.
+
+`library` `actively-maintained` `production-ready`
+
+🔗 [surrealdb.com](https://surrealdb.com)
+
 #### [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)
 
 ⭐ 25.8k · 🐍 Python · 📜 MIT · 🟢 Active
@@ -402,21 +441,12 @@ Stores and retrievers for RAG. Embeddings, hybrid search, re-ranking.
 
 🔗 [pageindex.ai](https://pageindex.ai)
 
-#### [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything)
-
-⭐ 19k · 🐍 Python · 📜 MIT · 🟢 Active
-
-> All-in-one multimodal RAG framework built on LightRAG that processes interleaved text, images, tables, and equations from PDFs and Office docs into a multimodal knowledge graph.
-
-`library` `actively-maintained`
-
-🔗 [arxiv.org](http://arxiv.org/abs/2510.12323)
-
 <details>
-<summary>Show 4 more</summary>
+<summary>Show 5 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
+| [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | 19k | Python | All-in-one multimodal RAG framework built on LightRAG that processes interleaved text, images, tables, and equations from PDFs and Office docs into a multimodal knowledge graph. |
 | [neuml/txtai](https://github.com/neuml/txtai) | 12.4k | Python | All-in-one AI framework built around an embeddings database that combines vector indexes, graph networks, and SQL for semantic search, RAG, and language-model workflows. |
 | [yichuan-w/LEANN](https://github.com/yichuan-w/LEANN) | 10.9k | Python | Vector index that uses graph-based selective recomputation and high-degree preserving pruning to compute embeddings on-demand instead of storing them, claiming 97% storage savings while keeping accuracy. Targets local RAG over personal data (files, emails, browser/chat history) on a laptop. |
 | [Future-House/paper-qa](https://github.com/Future-House/paper-qa) | 8.4k | Python | RAG package focused on scientific PDFs, text, Office docs, and source code, with high-accuracy retrieval, citations, and an agent loop for iteratively answering questions over a paper corpus. |
@@ -479,7 +509,7 @@ Parse PDFs, scrape pages, chunk content. The 'ingest' side of RAG.
 🔗 [ocrmypdf.readthedocs.io](http://ocrmypdf.readthedocs.io/)
 
 <details>
-<summary>Show 19 more</summary>
+<summary>Show 20 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
@@ -501,6 +531,7 @@ Parse PDFs, scrape pages, chunk content. The 'ingest' side of RAG.
 | [lotus-data/lotus](https://github.com/lotus-data/lotus) | 1.6k | Python | Pandas-like API for running 'semantic operators' (sem_filter, sem_map, etc.) over structured and unstructured data using LLMs and embeddings, with query optimization claimed to give up to 1000x speedups. From Stanford research on semantic operators. |
 | [emcf/thepipe](https://github.com/emcf/thepipe) | 1.5k | Python | Python package that scrapes clean markdown, multimodal media, and structured data from PDFs, URLs, Office docs, notebooks, video and audio using vision-language models for layout analysis. |
 | [code-kern-ai/refinery](https://github.com/code-kern-ai/refinery) | 1.5k | Python | An open-source data-labeling and curation workbench for NLP that combines manual annotation with weak-supervision/heuristic labeling functions and active learning to scale up labeled training data. Treats training data as a versioned software artifact. |
+| [jerryjliu/liteparse_samples](https://github.com/jerryjliu/liteparse_samples) | 490 | HTML | Interactive demos for LlamaIndex's LiteParse (a fast, local, model-free document parser): a side-by-side comparison against PyPDF and PyMuPDF on real government PDFs, a visual-citations demo with bounding-box overlays, and a Claude Code skill that answers questions over your docs with cited source pages. |
 | [gkamradt/ChunkViz](https://github.com/gkamradt/ChunkViz) | 341 | JavaScript | An interactive web tool by Greg Kamradt that visualizes how different text-splitting strategies (character, recursive, token, etc.) chunk a piece of text. Educational utility for tuning RAG chunking. |
 
 </details>
@@ -564,7 +595,7 @@ Crawlers, scrapers, and source-specific extractors.
 🔗 [scrapling.readthedocs.io](https://scrapling.readthedocs.io/en/latest/)
 
 <details>
-<summary>Show 13 more</summary>
+<summary>Show 14 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
@@ -579,6 +610,7 @@ Crawlers, scrapers, and source-specific extractors.
 | [trevorhobenshield/twitter-api-client](https://github.com/trevorhobenshield/twitter-api-client) | 1.9k | Python | An async Python client implementing X/Twitter's v1, v2, and GraphQL APIs for both authenticated automation (posting, DMs) and large-scale scraping of users, tweets, search, and Spaces audio. Login-by-cookie due to API restrictions. |
 | [philschmid/clipper.js](https://github.com/philschmid/clipper.js) | 618 | TypeScript | A small Node.js CLI that fetches a web page, extracts the main content with Mozilla Readability, and converts it to Markdown using Turndown, with batch crawling support. Handy as a lightweight ingestion step for RAG. |
 | [TufayelLUS/LinkedIn-Scraper](https://github.com/TufayelLUS/LinkedIn-Scraper) | 270 | Python | LinkedIn lead scraper that pulls profile and email data from company directories, distributed both as a Python script and a precompiled Windows GUI. Intended for lead generation rather than RAG ingestion. |
+| [brightdata/cli](https://github.com/brightdata/cli) | 162 | TypeScript | Bright Data's official CLI for scraping URLs, running Google/Bing/Yandex searches with structured JSON output, AI-powered web discovery, and 40+ platform-specific extractors (Amazon, LinkedIn, TikTok). Also installs Bright Data agent skills and registers their MCP server into Claude Code, Cursor, or Codex. |
 | [kaydotai/kay](https://github.com/kaydotai/kay) | 111 | Python | A Python client for Kay.ai's hosted Context Retrieval API, originally aimed at returning company-data embeddings for RAG. The hosted service has been paused since June 2024 and the repo is effectively frozen. |
 | [manjuq/LinkedIn-Job-Applicant-Scraper](https://github.com/manjuq/LinkedIn-Job-Applicant-Scraper) | 13 | Jupyter Notebook | Small Selenium notebook that logs into LinkedIn and scrapes job applicant profile fields (name, contact, current title, resume link). A demo project, not a maintained library. |
 

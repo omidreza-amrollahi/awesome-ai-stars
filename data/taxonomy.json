@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-04-27T12:00:09.889Z",
-  "repoCount": 427,
+  "generatedAt": "2026-04-29T09:55:48.484Z",
+  "repoCount": 455,
   "repos": {
     "CatchTheTornado/text-extract-api": {
       "name": "CatchTheTornado/text-extract-api",
@@ -798,9 +798,11 @@
     },
     "NousResearch/hermes-agent": {
       "name": "NousResearch/hermes-agent",
-      "category": "specialized-agents/coding-agents",
-      "summary": "Nous Research's self-improving general-purpose agent that creates skills from experience, persists memory across sessions, and can be reached from CLI or messaging platforms (Telegram, Discord, Slack, WhatsApp). Provider-agnostic — works with Nous Portal, OpenRouter, NVIDIA NIM, OpenAI, or any custom endpoint.",
+      "category": "stack/agent-frameworks",
+      "summary": "A self-improving personal agent from Nous Research that creates skills from experience, persists knowledge, searches its own past conversations, and runs cross-platform (Linux/macOS/WSL/Termux) with pluggable model providers. Reachable from Telegram, Discord, Slack, WhatsApp, Signal, and email via a gateway, not just the terminal.",
+      "useIf": "You want an always-on personal agent you can reach from any messaging app and that learns about you across sessions.",
       "tags": [
+        "framework",
         "cli",
         "actively-maintained",
         "production-ready"
@@ -1687,10 +1689,13 @@
     "browserbase/stagehand": {
       "name": "browserbase/stagehand",
       "category": "specialized-agents/browser-automation",
-      "summary": "TypeScript/Python SDK on top of Playwright for writing browser automations that mix natural-language `act`/`extract` calls with explicit Playwright code, with caching and self-healing for repeatable production workflows.",
+      "summary": "A browser-agent SDK that lets you mix natural-language steps with explicit Playwright-style code in the same script, with action preview, caching, and self-healing when sites change. Works best with an LLM key plus Browserbase credentials.",
+      "useIf": "You want AI for the unpredictable parts of a browser flow and deterministic code for the parts you already understand.",
       "tags": [
         "framework",
-        "actively-maintained"
+        "library",
+        "actively-maintained",
+        "production-ready"
       ]
     },
     "microsoft/autogen": {
@@ -2099,12 +2104,13 @@
     "browser-use/browser-use": {
       "name": "browser-use/browser-use",
       "category": "specialized-agents/browser-automation",
-      "summary": "A Python library that lets LLM agents drive a real browser via Playwright by exposing pages as structured, accessibility-aware actions. Widely used for web automation and as the backend for many open-source web agents.",
-      "useIf": "You want to give an LLM agent reliable, scriptable control of a Chromium browser without writing low-level Playwright glue.",
+      "summary": "A Python library that makes websites accessible to LLM agents and ships templates, examples, and an open benchmark of 100 real-world browser tasks. Open-source agent for custom tools and code-level integration; managed cloud agent with stealth, proxy rotation, captcha solving, and 1000+ integrations.",
+      "useIf": "You want to give an LLM a browser and either self-host the loop or hand off to a managed browser fleet.",
       "tags": [
         "library",
-        "production-ready",
-        "actively-maintained"
+        "hosted-service",
+        "actively-maintained",
+        "production-ready"
       ]
     },
     "steel-dev/steel-browser": {
@@ -3824,6 +3830,307 @@
       "tags": [
         "library",
         "actively-maintained"
+      ]
+    },
+    "hesreallyhim/awesome-claude-code": {
+      "name": "hesreallyhim/awesome-claude-code",
+      "category": "learn/tutorials",
+      "summary": "A curated awesome-list of skills, hooks, slash-commands, agent orchestrators, applications, and plugins for Claude Code. The README is mid-reorganization but the repo is widely used as the canonical pointer to community Claude Code resources.",
+      "useIf": "You're getting started with Claude Code and want a single index of community plugins, skills, and orchestrators rather than discovering them one repo at a time.",
+      "tags": [
+        "tutorial",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "langchain-ai/openwork": {
+      "name": "langchain-ai/openwork",
+      "category": "stack/agent-frameworks",
+      "summary": "A desktop interface for deepagentsjs — an opinionated harness for building deep agents with filesystem access, planning, and subagent delegation. Ships with provider support for Anthropic, OpenAI, and Google models.",
+      "tags": [
+        "framework",
+        "actively-maintained",
+        "early"
+      ]
+    },
+    "PrefectHQ/prefect": {
+      "name": "PrefectHQ/prefect",
+      "category": "stack/frameworks",
+      "summary": "A Python workflow orchestration framework for building data and ML pipelines, with scheduling, caching, retries, and event-based automations exposed via flow/task decorators. Pairs a self-hostable server and UI with a managed Cloud option.",
+      "useIf": "You need to schedule, retry, and observe long-running Python jobs (including agent or ML workflows) and want a mature orchestrator rather than rolling your own.",
+      "tags": [
+        "framework",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "vercel-labs/json-render": {
+      "name": "vercel-labs/json-render",
+      "category": "interface/ui-components",
+      "summary": "A generative UI framework where the model emits JSON constrained to a developer-defined component catalog, then renders progressively across React, Vue, Svelte, Solid, React Native, Next.js, Remotion, PDF, email, Ink, and more. Ships 36 prebuilt shadcn/ui components.",
+      "useIf": "You want LLMs to generate dynamic interfaces but need hard guardrails on which components and props are allowed.",
+      "tags": [
+        "framework",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "vercel-labs/agent-skills": {
+      "name": "vercel-labs/agent-skills",
+      "category": "specialized-agents/coding-agents",
+      "summary": "Vercel's official collection of skills for AI coding agents covering React/Next.js performance, web design and accessibility audits, and React Native best practices. Skills follow the agentskills.io packaging format.",
+      "useIf": "You're using a coding agent on a Vercel/Next.js stack and want vendor-grade guidelines auto-applied during review and authoring.",
+      "tags": [
+        "library",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "benjitaylor/agentation": {
+      "name": "benjitaylor/agentation",
+      "category": "specialized-agents/coding-agents",
+      "summary": "A visual feedback toolbar that lets you click, select text, or drag-select regions on a running React app and copy structured markdown (selectors, positions, context) for an AI coding agent to grep against.",
+      "tags": [
+        "library",
+        "actively-maintained"
+      ]
+    },
+    "microsoft/agent-lightning": {
+      "name": "microsoft/agent-lightning",
+      "category": "stack/agent-frameworks",
+      "summary": "A trainer that wraps existing agents (LangChain, OpenAI Agent SDK, AutoGen, CrewAI, Microsoft Agent Framework, or raw Python) and optimizes them with reinforcement learning, prompt optimization, or supervised fine-tuning with near-zero code changes. Supports selectively training individual agents inside a multi-agent system.",
+      "useIf": "You already have an agent built in some framework and want to apply RL or prompt tuning without rewriting it.",
+      "tags": [
+        "framework",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "Agent-Field/agentfield": {
+      "name": "Agent-Field/agentfield",
+      "category": "stack/agent-frameworks",
+      "summary": "An open-source control plane that exposes agent functions as REST endpoints with built-in routing, async execution, human-in-the-loop pauses, cryptographic identity per agent, and immutable audit logs. SDKs in Python, Go, and TypeScript.",
+      "tags": [
+        "framework",
+        "actively-maintained",
+        "early"
+      ]
+    },
+    "agentscope-ai/QwenPaw": {
+      "name": "agentscope-ai/QwenPaw",
+      "category": "stack/agent-frameworks",
+      "summary": "A self-hostable personal AI assistant (formerly CoPaw) built on AgentScope, with built-in skills for scheduling, document processing and news digests, multi-agent collaboration, tool/file guards, and connectors for DingTalk, Feishu, WeChat, Discord, and Telegram. Memory and personalization stay on your machine.",
+      "useIf": "You want a Hermes-style personal assistant but with stronger Chinese-platform integrations and fully local data.",
+      "tags": [
+        "framework",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "flyteorg/flyte": {
+      "name": "flyteorg/flyte",
+      "category": "stack/frameworks",
+      "summary": "A Kubernetes-native orchestrator for ML pipelines, models, and agents written in pure Python, currently transitioning to Flyte 2 with a Devbox local experience. The open-source v2 backend is in progress; production users typically run Union.ai's managed backend.",
+      "tags": [
+        "framework",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "RightNow-AI/openfang": {
+      "name": "RightNow-AI/openfang",
+      "category": "stack/agent-frameworks",
+      "summary": "An open-source 'Agent OS' written in Rust that compiles to a single ~32MB binary and ships seven pre-built autonomous 'Hands' (Clip, Lead, Collector, Predictor, etc.) which run on schedules to do things like build knowledge graphs, generate leads, or cut YouTube shorts without prompting.",
+      "useIf": "You want autonomous, scheduled agents running 24/7 from a single binary rather than another Python orchestrator.",
+      "tags": [
+        "framework",
+        "cli",
+        "actively-maintained",
+        "early"
+      ]
+    },
+    "paperclipai/paperclip": {
+      "name": "paperclipai/paperclip",
+      "category": "stack/agent-frameworks",
+      "summary": "A Node.js server and React UI that orchestrates many heterogeneous agents (Claude Code, Codex, Cursor, OpenClaw) into an org chart with goals, budgets, governance, and audit trails. Positions itself as 'the company' to OpenClaw's 'employee'.",
+      "useIf": "You're juggling many parallel coding/agent terminals and want a task-manager-style dashboard with cost limits and traceability.",
+      "tags": [
+        "framework",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "NVIDIA/NemoClaw": {
+      "name": "NVIDIA/NemoClaw",
+      "category": "learn/enterprise-references",
+      "summary": "An NVIDIA reference stack that runs OpenClaw inside the NVIDIA OpenShell sandbox runtime with managed inference, hardened blueprints, state management, and channel messaging. Alpha software intended as a hardened deployment template, not a production product.",
+      "tags": [
+        "framework",
+        "actively-maintained",
+        "early"
+      ]
+    },
+    "obra/superpowers": {
+      "name": "obra/superpowers",
+      "category": "specialized-agents/coding-agents",
+      "summary": "A complete software-development methodology for coding agents built as composable skills plus seed instructions: it forces brainstorming and a written spec, an implementation plan, then subagent-driven TDD execution. Distributed via Claude Code, Codex, Cursor, OpenCode, Gemini, and Copilot CLI plugin marketplaces.",
+      "useIf": "You want your coding agent to stop diving into code and instead negotiate a spec, plan, and TDD loop with you.",
+      "tags": [
+        "framework",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "bmad-code-org/BMAD-METHOD": {
+      "name": "bmad-code-org/BMAD-METHOD",
+      "category": "specialized-agents/coding-agents",
+      "summary": "An agile AI-driven development framework with 12+ specialized agent personas (PM, Architect, Developer, UX, etc.), structured workflows, and a 'party mode' for multi-persona collaboration. Scale-adaptive: adjusts depth from bug fixes up to enterprise systems.",
+      "useIf": "You want a heavier, role-based methodology around your coding agent rather than a single skills bundle.",
+      "tags": [
+        "framework",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "nottelabs/notte": {
+      "name": "nottelabs/notte",
+      "category": "specialized-agents/browser-automation",
+      "summary": "A web-agent framework that mixes deterministic Playwright-compatible scripting with LLM steps to cut cost and improve reliability, plus a hosted API offering stealth browser sessions, CAPTCHA solving, credential vaults, and digital personas. Open source core with paid managed infra.",
+      "tags": [
+        "framework",
+        "hosted-service",
+        "actively-maintained",
+        "early"
+      ]
+    },
+    "PurpleAILAB/Decepticon": {
+      "name": "PurpleAILAB/Decepticon",
+      "category": "learn/reference-architectures",
+      "summary": "An autonomous red-team agent built on LangChain/LangGraph that generates an engagement package (RoE, ConOps, deconfliction plan, OPPLAN) and then executes real kill chains — recon, exploitation, privilege escalation, lateral movement, C2 — inside an isolated Kali sandbox using persistent tmux sessions.",
+      "useIf": "You want a reference architecture for an autonomous, tool-using agent operating against a real interactive shell environment with strict guardrails.",
+      "tags": [
+        "demo",
+        "actively-maintained"
+      ]
+    },
+    "brightdata/cli": {
+      "name": "brightdata/cli",
+      "category": "stack/data-connectors",
+      "summary": "Bright Data's official CLI for scraping URLs, running Google/Bing/Yandex searches with structured JSON output, AI-powered web discovery, and 40+ platform-specific extractors (Amazon, LinkedIn, TikTok). Also installs Bright Data agent skills and registers their MCP server into Claude Code, Cursor, or Codex.",
+      "tags": [
+        "cli",
+        "hosted-service",
+        "actively-maintained",
+        "early"
+      ]
+    },
+    "MemPalace/mempalace": {
+      "name": "MemPalace/mempalace",
+      "category": "stack/memory-state",
+      "summary": "A local-first AI memory system that stores conversation history verbatim (no summarization) and indexes it as wings/rooms/drawers for scoped semantic search; reports 96.6% raw R@5 on LongMemEval with no LLM, no API key. ChromaDB by default with a pluggable backend interface.",
+      "useIf": "You want a benchmarked memory layer for an agent and care about keeping the data on your own machine.",
+      "tags": [
+        "library",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "open-gitagent/gitagent": {
+      "name": "open-gitagent/gitagent",
+      "category": "stack/agent-frameworks",
+      "summary": "A framework where the agent itself is a git repository — agent.yaml, SOUL.md, RULES.md, memory/, tools/, skills/, hooks/ are all version-controlled files you can fork, branch, and diff. Provides an in-process SDK (no subprocess) mirroring the Claude Agent SDK shape.",
+      "tags": [
+        "framework",
+        "cli",
+        "actively-maintained",
+        "early"
+      ]
+    },
+    "surrealdb/surrealdb": {
+      "name": "surrealdb/surrealdb",
+      "category": "stack/vector-retrieval",
+      "summary": "A multi-model database in Rust that combines document, graph, relational, time-series, geospatial and key-value with full-text, vector, and hybrid search via SurrealQL. Runs embedded, in-browser via WebAssembly, or as a distributed cluster, and exposes auth/permissions so it can double as a backend-as-a-service.",
+      "useIf": "You want one database for an AI app's vectors, graph relationships, and operational data instead of stitching three together.",
+      "tags": [
+        "library",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "andrewyng/context-hub": {
+      "name": "andrewyng/context-hub",
+      "category": "stack/mcp-tools",
+      "summary": "A CLI ('chub') that gives coding agents curated, versioned API/SDK docs as markdown, with per-agent annotations that persist across sessions and an upvote/downvote channel back to doc authors. The docs themselves live in this repo so you can audit and contribute to what your agent reads.",
+      "useIf": "Your coding agent keeps hallucinating SDK signatures and you want it to read maintained reference docs instead.",
+      "tags": [
+        "cli",
+        "library",
+        "actively-maintained"
+      ]
+    },
+    "jerryjliu/liteparse_samples": {
+      "name": "jerryjliu/liteparse_samples",
+      "category": "stack/document-processing",
+      "summary": "Interactive demos for LlamaIndex's LiteParse (a fast, local, model-free document parser): a side-by-side comparison against PyPDF and PyMuPDF on real government PDFs, a visual-citations demo with bounding-box overlays, and a Claude Code skill that answers questions over your docs with cited source pages.",
+      "tags": [
+        "demo",
+        "actively-maintained",
+        "early"
+      ]
+    },
+    "forrestchang/andrej-karpathy-skills": {
+      "name": "forrestchang/andrej-karpathy-skills",
+      "category": "specialized-agents/coding-agents",
+      "summary": "A single CLAUDE.md file encoding four principles (Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution) derived from Andrej Karpathy's observations on common LLM coding pitfalls. Drop-in fix for agents that overcomplicate, edit unrelated code, or hide their assumptions.",
+      "useIf": "You want one file you can copy into any project to make Claude Code less prone to overengineering and silent assumptions.",
+      "tags": [
+        "library",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "addyosmani/agent-skills": {
+      "name": "addyosmani/agent-skills",
+      "category": "specialized-agents/coding-agents",
+      "summary": "20 production-grade engineering skills (spec, plan, build, test, review, simplify, ship) for AI coding agents, exposed as 7 slash commands that map onto the development lifecycle. Plain-markdown skills work across Claude Code, Cursor, Gemini CLI, OpenCode, Copilot, Kiro, and Windsurf.",
+      "useIf": "You want a structured dev-lifecycle workflow for your coding agent that ports across editors instead of being locked to one.",
+      "tags": [
+        "library",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "microsoft/playwright": {
+      "name": "microsoft/playwright",
+      "category": "specialized-agents/browser-automation",
+      "summary": "A cross-browser (Chromium, Firefox, WebKit) automation framework with auto-waiting locators, full browser-context isolation, and trace/video capture. Now ships first-class entry points for AI agents: a Playwright CLI for coding agents and an MCP server for LLM-driven automation.",
+      "useIf": "You're building an AI agent that needs a battle-tested, scriptable browser substrate with strong debugging tools.",
+      "tags": [
+        "library",
+        "framework",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "puppeteer/puppeteer": {
+      "name": "puppeteer/puppeteer",
+      "category": "specialized-agents/browser-automation",
+      "summary": "A JavaScript library that drives Chrome or Firefox over the DevTools Protocol or WebDriver BiDi, defaulting to headless mode. Pairs with chrome-devtools-mcp, a Puppeteer-based MCP server, when you want LLM-driven control.",
+      "tags": [
+        "library",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "SeleniumHQ/selenium": {
+      "name": "SeleniumHQ/selenium",
+      "category": "specialized-agents/browser-automation",
+      "summary": "The original W3C WebDriver implementation — an umbrella project of language bindings (Java, Python, Ruby, JS, .NET, Rust) and a grid for distributed browser execution. The substrate most enterprise browser automation still runs on.",
+      "tags": [
+        "framework",
+        "library",
+        "actively-maintained",
+        "production-ready"
       ]
     }
   }

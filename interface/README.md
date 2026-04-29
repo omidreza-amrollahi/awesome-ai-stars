@@ -4,14 +4,14 @@
 
 > How users (or other agents) talk to your LLM app.
 
-**21 repos across 3 categories**
+**22 repos across 3 categories**
 
 ---
 
 ## 📑 In this group
 
 - [Chat UIs](#chat-uis) (6)
-- [UI Components](#ui-components) (4)
+- [UI Components](#ui-components) (5)
 - [Voice & Speech](#voice-speech) (11)
 
 ---
@@ -98,6 +98,18 @@ Composable building blocks for chat interfaces (streaming, tool calls, citations
 `framework` `actively-maintained` `production-ready`
 
 🔗 [docs.copilotkit.ai](https://docs.copilotkit.ai)
+
+#### [vercel-labs/json-render](https://github.com/vercel-labs/json-render)
+
+⭐ 14.5k · 🔷 TypeScript · 📜 Apache-2.0 · 🟢 Active
+
+> A generative UI framework where the model emits JSON constrained to a developer-defined component catalog, then renders progressively across React, Vue, Svelte, Solid, React Native, Next.js, Remotion, PDF, email, Ink, and more. Ships 36 prebuilt shadcn/ui components.
+
+**Use if:** You want LLMs to generate dynamic interfaces but need hard guardrails on which components and props are allowed.
+
+`framework` `actively-maintained` `production-ready`
+
+🔗 [json-render.dev](https://json-render.dev)
 
 #### [google/A2UI](https://github.com/google/A2UI)
 
